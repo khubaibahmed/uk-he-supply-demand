@@ -1,0 +1,106 @@
+group_key,year,total_acceptances,clearing_acceptances,clearing_share,group_label,family
+allied_health,2019,63085,9695,0.15368154077831497,Health and care (allied),Health
+allied_health,2020,73735,11700,0.15867634095070185,Health and care (allied),Health
+allied_health,2021,75440,8375,0.11101537645811241,Health and care (allied),Health
+allied_health,2022,71650,9985,0.1393579902302861,Health and care (allied),Health
+allied_health,2023,71240,11415,0.16023301516002245,Health and care (allied),Health
+allied_health,2024,72860,11705,0.16065056272303047,Health and care (allied),Health
+allied_health,2025,75985,12220,0.16082121471343028,Health and care (allied),Health
+biological_sciences,2019,33355,4830,0.14480587618048268,Biological and sport sciences,STEM
+biological_sciences,2020,34345,5045,0.14689183287232493,Biological and sport sciences,STEM
+biological_sciences,2021,34460,3580,0.10388856645385955,Biological and sport sciences,STEM
+biological_sciences,2022,33610,4210,0.12526033918476645,Biological and sport sciences,STEM
+biological_sciences,2023,32155,4425,0.13761467889908258,Biological and sport sciences,STEM
+biological_sciences,2024,31770,4225,0.13298709474346868,Biological and sport sciences,STEM
+biological_sciences,2025,31780,4225,0.1329452485840151,Biological and sport sciences,STEM
+business,2019,75310,11185,0.14851945292789803,Business and management,Social sciences
+business,2020,79430,12550,0.15800075538209746,Business and management,Social sciences
+business,2021,83650,8450,0.10101613867304243,Business and management,Social sciences
+business,2022,90460,10425,0.11524430687596728,Business and management,Social sciences
+business,2023,90200,11830,0.1311529933481153,Business and management,Social sciences
+business,2024,92390,11910,0.1289100552007793,Business and management,Social sciences
+business,2025,92635,12060,0.13018837372483402,Business and management,Social sciences
+computing,2019,30710,3920,0.1276457180071638,Computing,STEM
+computing,2020,32700,4875,0.14908256880733944,Computing,STEM
+computing,2021,30920,3600,0.11642949547218628,Computing,STEM
+computing,2022,34185,4705,0.13763346497001608,Computing,STEM
+computing,2023,36155,5790,0.16014382519706818,Computing,STEM
+computing,2024,38095,6105,0.16025725160782256,Computing,STEM
+computing,2025,36660,5675,0.15480087288597927,Computing,STEM
+creative_arts,2019,54685,4120,0.07534058699826278,Creative arts and design,Arts and humanities
+creative_arts,2020,56250,4745,0.08435555555555556,Creative arts and design,Arts and humanities
+creative_arts,2021,51890,3900,0.07515899017151667,Creative arts and design,Arts and humanities
+creative_arts,2022,53145,3900,0.0733841377363816,Creative arts and design,Arts and humanities
+creative_arts,2023,50640,3935,0.07770537124802528,Creative arts and design,Arts and humanities
+creative_arts,2024,50945,3750,0.07360879379723231,Creative arts and design,Arts and humanities
+creative_arts,2025,50390,3665,0.07273268505655885,Creative arts and design,Arts and humanities
+education,2019,16740,1795,0.10722819593787336,Education and teaching,Social sciences
+education,2020,17945,2125,0.11841738645862357,Education and teaching,Social sciences
+education,2021,17105,1525,0.08915521777258112,Education and teaching,Social sciences
+education,2022,16975,1665,0.09808541973490427,Education and teaching,Social sciences
+education,2023,15250,1820,0.11934426229508197,Education and teaching,Social sciences
+education,2024,14990,1845,0.12308205470313542,Education and teaching,Social sciences
+education,2025,15440,1790,0.11593264248704663,Education and teaching,Social sciences
+engineering,2019,30725,4960,0.1614320585842148,Engineering,STEM
+engineering,2020,32305,5640,0.17458597740287882,Engineering,STEM
+engineering,2021,31725,3680,0.11599684791174153,Engineering,STEM
+engineering,2022,30820,4035,0.1309214795587281,Engineering,STEM
+engineering,2023,30305,4820,0.15904966177198482,Engineering,STEM
+engineering,2024,32850,5510,0.16773211567732116,Engineering,STEM
+engineering,2025,36875,6040,0.1637966101694915,Engineering,STEM
+humanities,2019,38525,4835,0.1255029201817002,Humanities and languages,Arts and humanities
+humanities,2020,37085,4840,0.13051098827019011,Humanities and languages,Arts and humanities
+humanities,2021,34695,2900,0.08358553105634818,Humanities and languages,Arts and humanities
+humanities,2022,34190,3445,0.10076045627376426,Humanities and languages,Arts and humanities
+humanities,2023,33595,3810,0.11340973359130824,Humanities and languages,Arts and humanities
+humanities,2024,33155,3690,0.11129543055346101,Humanities and languages,Arts and humanities
+humanities,2025,32300,3580,0.1108359133126935,Humanities and languages,Arts and humanities
+law,2019,26280,4470,0.17009132420091325,Law,Social sciences
+law,2020,27730,4730,0.17057338622430582,Law,Social sciences
+law,2021,27970,3270,0.11691097604576332,Law,Social sciences
+law,2022,27860,4030,0.14465183058147882,Law,Social sciences
+law,2023,28195,4805,0.1704202872849796,Law,Social sciences
+law,2024,29835,4740,0.15887380593262945,Law,Social sciences
+law,2025,32440,4830,0.14889025893958077,Law,Social sciences
+mathematical_sciences,2019,9740,1465,0.1504106776180698,Mathematical sciences,STEM
+mathematical_sciences,2020,10310,1570,0.15227934044616878,Mathematical sciences,STEM
+mathematical_sciences,2021,10140,1035,0.10207100591715976,Mathematical sciences,STEM
+mathematical_sciences,2022,9770,1255,0.1284544524053224,Mathematical sciences,STEM
+mathematical_sciences,2023,9670,1480,0.15305067218200621,Mathematical sciences,STEM
+mathematical_sciences,2024,9995,1520,0.1520760380190095,Mathematical sciences,STEM
+mathematical_sciences,2025,10730,1455,0.13560111835973904,Mathematical sciences,STEM
+medicine,2019,10105,925,0.09153884215734785,Medicine,Health
+medicine,2020,11115,1540,0.1385515069725596,Medicine,Health
+medicine,2021,11545,750,0.06496318752706799,Medicine,Health
+medicine,2022,10430,1140,0.10930009587727708,Medicine,Health
+medicine,2023,10925,1240,0.11350114416475973,Medicine,Health
+medicine,2024,11610,1105,0.09517657192075797,Medicine,Health
+medicine,2025,11950,970,0.08117154811715481,Medicine,Health
+nursing_midwifery,2019,29805,3285,0.11021640664318068,Nursing and midwifery,Health
+nursing_midwifery,2020,37185,4730,0.127201828694366,Nursing and midwifery,Health
+nursing_midwifery,2021,37270,3415,0.09162865575529917,Nursing and midwifery,Health
+nursing_midwifery,2022,33720,3805,0.11284104389086595,Nursing and midwifery,Health
+nursing_midwifery,2023,30690,4355,0.1419028999674161,Nursing and midwifery,Health
+nursing_midwifery,2024,30975,4500,0.14527845036319612,Nursing and midwifery,Health
+nursing_midwifery,2025,30895,4835,0.15649781518044992,Nursing and midwifery,Health
+physical_sciences,2019,12335,1740,0.1410620186461289,Physical sciences,STEM
+physical_sciences,2020,12355,1845,0.14933225414811818,Physical sciences,STEM
+physical_sciences,2021,11705,985,0.08415207176420333,Physical sciences,STEM
+physical_sciences,2022,11405,1190,0.104340201665936,Physical sciences,STEM
+physical_sciences,2023,11315,1445,0.12770658418029165,Physical sciences,STEM
+physical_sciences,2024,11925,1595,0.13375262054507336,Physical sciences,STEM
+physical_sciences,2025,12025,1380,0.11476091476091477,Physical sciences,STEM
+psychology,2019,26325,3595,0.1365622032288699,Psychology,Social sciences
+psychology,2020,28470,4105,0.14418686336494554,Psychology,Social sciences
+psychology,2021,27625,2725,0.09864253393665158,Psychology,Social sciences
+psychology,2022,27650,3290,0.1189873417721519,Psychology,Social sciences
+psychology,2023,26775,3715,0.13874883286647993,Psychology,Social sciences
+psychology,2024,26025,3520,0.13525456292026897,Psychology,Social sciences
+psychology,2025,26600,3560,0.13383458646616542,Psychology,Social sciences
+social_sciences,2019,64945,9890,0.15228270074678574,Social sciences,Social sciences
+social_sciences,2020,65930,10630,0.16123160928257244,Social sciences,Social sciences
+social_sciences,2021,63890,6960,0.10893723587415871,Social sciences,Social sciences
+social_sciences,2022,59250,8085,0.13645569620253165,Social sciences,Social sciences
+social_sciences,2023,57015,8660,0.1518898535473121,Social sciences,Social sciences
+social_sciences,2024,56120,8755,0.1560049893086244,Social sciences,Social sciences
+social_sciences,2025,58260,9290,0.1594576038448335,Social sciences,Social sciences

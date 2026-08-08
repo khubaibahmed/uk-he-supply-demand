@@ -1,0 +1,606 @@
+academic_year,academic_year_start,subject,pct_hours_out_of_field,hours,headcount
+2010/11,2010,All Design and Technology,27.4,63233.0,6949.0
+2011/12,2011,All Design and Technology,25.0,55541.0,6349.0
+2012/13,2012,All Design and Technology,22.7,48644.0,5857.0
+2013/14,2013,All Design and Technology,20.4,41591.0,5246.0
+2014/15,2014,All Design and Technology,18.4,35874.0,4961.0
+2015/16,2015,All Design and Technology,17.3,31539.0,4690.0
+2016/17,2016,All Design and Technology,15.9,27605.0,4455.0
+2017/18,2017,All Design and Technology,15.9,25701.0,4205.0
+2018/19,2018,All Design and Technology,16.5,25901.0,4555.0
+2019/20,2019,All Design and Technology,17.4,26368.0,4659.0
+2020/21,2020,All Design and Technology,17.5,26069.0,4564.0
+2021/22,2021,All Design and Technology,18.2,27890.0,4787.0
+2022/23,2022,All Design and Technology,19.7,30629.0,5226.0
+2023/24,2023,All Design and Technology,21.6,33303.0,5564.0
+2024/25,2024,All Design and Technology,22.7,34733.0,5895.0
+2025/26,2025,All Design and Technology,25.1,38534.0,6537.0
+2010/11,2010,All EBacc Subjects,15.4,280121.0,25325.0
+2011/12,2011,All EBacc Subjects,14.2,263294.0,24872.0
+2012/13,2012,All EBacc Subjects,13.2,248946.0,24172.0
+2013/14,2013,All EBacc Subjects,12.5,236394.0,23390.0
+2014/15,2014,All EBacc Subjects,12.1,231239.0,23474.0
+2015/16,2015,All EBacc Subjects,12.0,228405.0,23509.0
+2016/17,2016,All EBacc Subjects,11.4,220552.0,23310.0
+2017/18,2017,All EBacc Subjects,11.4,222815.0,23573.0
+2018/19,2018,All EBacc Subjects,11.3,227455.0,23915.0
+2019/20,2019,All EBacc Subjects,11.1,226651.0,23648.0
+2020/21,2020,All EBacc Subjects,11.1,236756.0,23798.0
+2021/22,2021,All EBacc Subjects,10.6,231684.0,23327.0
+2022/23,2022,All EBacc Subjects,10.7,235873.0,25246.0
+2023/24,2023,All EBacc Subjects,11.3,246753.0,26406.0
+2024/25,2024,All EBacc Subjects,11.8,257485.0,28052.0
+2025/26,2025,All EBacc Subjects,12.5,274079.0,30099.0
+2010/11,2010,All Modern Foreign Languages,27.3,61113.0,5704.0
+2011/12,2011,All Modern Foreign Languages,26.6,61378.0,5749.0
+2012/13,2012,All Modern Foreign Languages,25.8,59805.0,5510.0
+2013/14,2013,All Modern Foreign Languages,25.2,58077.0,5314.0
+2014/15,2014,All Modern Foreign Languages,24.2,54548.0,4992.0
+2015/16,2015,All Modern Foreign Languages,23.9,52034.0,4776.0
+2016/17,2016,All Modern Foreign Languages,23.4,50419.0,4534.0
+2017/18,2017,All Modern Foreign Languages,23.9,50895.0,4542.0
+2018/19,2018,All Modern Foreign Languages,24.7,53260.0,4690.0
+2019/20,2019,All Modern Foreign Languages,24.4,52705.0,4620.0
+2020/21,2020,All Modern Foreign Languages,25.4,56452.0,4861.0
+2021/22,2021,All Modern Foreign Languages,26.0,59000.0,4985.0
+2022/23,2022,All Modern Foreign Languages,27.9,63312.0,5608.0
+2023/24,2023,All Modern Foreign Languages,29.1,65440.0,5868.0
+2024/25,2024,All Modern Foreign Languages,30.1,67452.0,6206.0
+2025/26,2025,All Modern Foreign Languages,31.3,69495.0,6558.0
+2010/11,2010,All Sciences,7.6,37123.0,4117.0
+2011/12,2011,All Sciences,7.1,34970.0,4089.0
+2012/13,2012,All Sciences,6.8,33471.0,4026.0
+2013/14,2013,All Sciences,6.3,31179.0,3767.0
+2014/15,2014,All Sciences,6.6,33005.0,4131.0
+2015/16,2015,All Sciences,6.7,33691.0,4393.0
+2016/17,2016,All Sciences,6.3,32223.0,4484.0
+2017/18,2017,All Sciences,6.5,33626.0,4596.0
+2018/19,2018,All Sciences,6.6,35305.0,4802.0
+2019/20,2019,All Sciences,6.7,36513.0,4993.0
+2020/21,2020,All Sciences,6.9,40089.0,5429.0
+2021/22,2021,All Sciences,6.7,40097.0,5554.0
+2022/23,2022,All Sciences,6.9,41346.0,6364.0
+2023/24,2023,All Sciences,7.2,43157.0,6689.0
+2024/25,2024,All Sciences,7.7,46259.0,7114.0
+2025/26,2025,All Sciences,8.2,50198.0,7883.0
+2010/11,2010,All subjects,18.5,613295.0,48618.0
+2011/12,2011,All subjects,17.0,564042.0,45684.0
+2012/13,2012,All subjects,15.6,518355.0,42948.0
+2013/14,2013,All subjects,14.6,478809.0,40417.0
+2014/15,2014,All subjects,13.8,450635.0,38686.0
+2015/16,2015,All subjects,13.4,423407.0,36669.0
+2016/17,2016,All subjects,12.3,388133.0,34374.0
+2017/18,2017,All subjects,12.1,376809.0,33396.0
+2018/19,2018,All subjects,12.0,380955.0,33634.0
+2019/20,2019,All subjects,11.9,381339.0,33691.0
+2020/21,2020,All subjects,11.8,392445.0,33941.0
+2021/22,2021,All subjects,11.4,390373.0,33582.0
+2022/23,2022,All subjects,11.6,398937.0,35032.0
+2023/24,2023,All subjects,12.1,411621.0,36015.0
+2024/25,2024,All subjects,12.5,426975.0,37406.0
+2025/26,2025,All subjects,13.2,457147.0,39805.0
+2010/11,2010,Art and Design,9.0,12170.0,1786.0
+2011/12,2011,Art and Design,7.7,10567.0,1617.0
+2012/13,2012,Art and Design,6.7,9003.0,1429.0
+2013/14,2013,Art and Design,5.7,7553.0,1245.0
+2014/15,2014,Art and Design,5.5,7153.0,1232.0
+2015/16,2015,Art and Design,5.0,6188.0,1147.0
+2016/17,2016,Art and Design,4.2,5065.0,1049.0
+2017/18,2017,Art and Design,4.1,4836.0,1086.0
+2018/19,2018,Art and Design,4.2,5080.0,1182.0
+2019/20,2019,Art and Design,4.5,5507.0,1253.0
+2020/21,2020,Art and Design,4.8,6007.0,1321.0
+2021/22,2021,Art and Design,4.4,5470.0,1312.0
+2022/23,2022,Art and Design,4.7,5902.0,1570.0
+2023/24,2023,Art and Design,5.0,6352.0,1575.0
+2024/25,2024,Art and Design,5.2,6482.0,1703.0
+2025/26,2025,Art and Design,5.9,7337.0,2129.0
+2010/11,2010,Biology,7.2,3113.0,638.0
+2011/12,2011,Biology,6.9,3211.0,631.0
+2012/13,2012,Biology,6.1,2945.0,619.0
+2013/14,2013,Biology,5.8,2849.0,629.0
+2014/15,2014,Biology,5.6,2743.0,580.0
+2015/16,2015,Biology,5.2,2543.0,607.0
+2016/17,2016,Biology,5.1,2465.0,600.0
+2017/18,2017,Biology,5.6,2750.0,670.0
+2018/19,2018,Biology,6.0,2994.0,706.0
+2019/20,2019,Biology,6.1,3068.0,741.0
+2020/21,2020,Biology,5.8,2952.0,690.0
+2021/22,2021,Biology,5.8,2928.0,745.0
+2022/23,2022,Biology,5.7,2790.0,729.0
+2023/24,2023,Biology,5.9,2765.0,777.0
+2024/25,2024,Biology,6.1,2791.0,773.0
+2025/26,2025,Biology,7.0,2941.0,809.0
+2010/11,2010,Business Studies,23.6,20029.0,3703.0
+2011/12,2011,Business Studies,21.0,17845.0,3490.0
+2012/13,2012,Business Studies,18.8,15651.0,3189.0
+2013/14,2013,Business Studies,18.6,15256.0,3038.0
+2014/15,2014,Business Studies,18.7,15035.0,2969.0
+2015/16,2015,Business Studies,18.5,13950.0,2696.0
+2016/17,2016,Business Studies,16.3,12060.0,2419.0
+2017/18,2017,Business Studies,15.7,11218.0,2252.0
+2018/19,2018,Business Studies,16.2,11828.0,2383.0
+2019/20,2019,Business Studies,17.6,12918.0,2562.0
+2020/21,2020,Business Studies,18.2,13692.0,2617.0
+2021/22,2021,Business Studies,18.5,14559.0,2769.0
+2022/23,2022,Business Studies,18.5,14774.0,2871.0
+2023/24,2023,Business Studies,19.0,15075.0,2921.0
+2024/25,2024,Business Studies,19.8,15807.0,2999.0
+2025/26,2025,Business Studies,21.2,16748.0,3103.0
+2010/11,2010,Chemistry,18.6,6685.0,1433.0
+2011/12,2011,Chemistry,17.7,6942.0,1445.0
+2012/13,2012,Chemistry,17.8,7472.0,1563.0
+2013/14,2013,Chemistry,17.3,7457.0,1536.0
+2014/15,2014,Chemistry,16.7,7359.0,1547.0
+2015/16,2015,Chemistry,17.0,7407.0,1605.0
+2016/17,2016,Chemistry,15.5,6851.0,1527.0
+2017/18,2017,Chemistry,15.3,6902.0,1563.0
+2018/19,2018,Chemistry,15.9,7360.0,1714.0
+2019/20,2019,Chemistry,16.1,7500.0,1688.0
+2020/21,2020,Chemistry,16.0,7482.0,1672.0
+2021/22,2021,Chemistry,15.8,7390.0,1603.0
+2022/23,2022,Chemistry,15.8,7005.0,1591.0
+2023/24,2023,Chemistry,15.8,6825.0,1621.0
+2024/25,2024,Chemistry,16.5,7101.0,1623.0
+2025/26,2025,Chemistry,16.5,6589.0,1538.0
+2010/11,2010,Combined Arts / Humanities / Social Studies,56.9,2884.0,710.0
+2011/12,2011,Combined Arts / Humanities / Social Studies,52.8,2002.0,585.0
+2012/13,2012,Combined Arts / Humanities / Social Studies,56.1,1974.0,544.0
+2013/14,2013,Combined Arts / Humanities / Social Studies,53.7,1399.0,438.0
+2014/15,2014,Combined Arts / Humanities / Social Studies,55.3,1176.0,382.0
+2015/16,2015,Combined Arts / Humanities / Social Studies,53.4,752.0,249.0
+2016/17,2016,Combined Arts / Humanities / Social Studies,55.3,775.0,305.0
+2017/18,2017,Combined Arts / Humanities / Social Studies,55.5,472.0,157.0
+2018/19,2018,Combined Arts / Humanities / Social Studies,59.3,454.0,163.0
+2019/20,2019,Combined Arts / Humanities / Social Studies,40.5,419.0,133.0
+2020/21,2020,Combined Arts / Humanities / Social Studies,45.3,583.0,163.0
+2021/22,2021,Combined Arts / Humanities / Social Studies,38.5,428.0,160.0
+2022/23,2022,Combined Arts / Humanities / Social Studies,34.0,341.0,115.0
+2023/24,2023,Combined Arts / Humanities / Social Studies,35.1,373.0,100.0
+2024/25,2024,Combined Arts / Humanities / Social Studies,32.5,327.0,100.0
+2025/26,2025,Combined Arts / Humanities / Social Studies,28.6,333.0,83.0
+2013/14,2013,Computer Science,16.6,258.0,60.0
+2014/15,2014,Computer Science,23.4,1870.0,422.0
+2015/16,2015,Computer Science,22.1,3175.0,687.0
+2016/17,2016,Computer Science,19.0,3908.0,856.0
+2017/18,2017,Computer Science,17.7,4385.0,924.0
+2018/19,2018,Computer Science,17.4,4899.0,1027.0
+2019/20,2019,Computer Science,17.5,5362.0,1148.0
+2020/21,2020,Computer Science,18.5,8620.0,1672.0
+2021/22,2021,Computer Science,17.8,9179.0,1733.0
+2022/23,2022,Computer Science,17.9,10278.0,2089.0
+2023/24,2023,Computer Science,17.7,10591.0,2133.0
+2024/25,2024,Computer Science,17.5,10986.0,2243.0
+2025/26,2025,Computer Science,18.5,11665.0,2425.0
+2010/11,2010,Design and Technology - Combined,25.8,28734.0,3967.0
+2011/12,2011,Design and Technology - Combined,23.7,25109.0,3666.0
+2012/13,2012,Design and Technology - Combined,21.2,21677.0,3317.0
+2013/14,2013,Design and Technology - Combined,19.1,18345.0,2960.0
+2014/15,2014,Design and Technology - Combined,17.1,15639.0,2748.0
+2015/16,2015,Design and Technology - Combined,16.1,14036.0,2571.0
+2016/17,2016,Design and Technology - Combined,14.8,12481.0,2506.0
+2017/18,2017,Design and Technology - Combined,14.6,11938.0,2424.0
+2018/19,2018,Design and Technology - Combined,14.8,12376.0,2577.0
+2019/20,2019,Design and Technology - Combined,15.5,13019.0,2692.0
+2020/21,2020,Design and Technology - Combined,15.2,12882.0,2626.0
+2021/22,2021,Design and Technology - Combined,15.5,13851.0,2827.0
+2022/23,2022,Design and Technology - Combined,17.5,16715.0,3302.0
+2023/24,2023,Design and Technology - Combined,19.2,18361.0,3513.0
+2024/25,2024,Design and Technology - Combined,20.8,20230.0,3816.0
+2025/26,2025,Design and Technology - Combined,23.6,23755.0,4399.0
+2010/11,2010,Design and Technology - Electronics/Systems and Control,20.7,1562.0,269.0
+2011/12,2011,Design and Technology - Electronics/Systems and Control,20.2,1487.0,261.0
+2012/13,2012,Design and Technology - Electronics/Systems and Control,20.2,1400.0,244.0
+2013/14,2013,Design and Technology - Electronics/Systems and Control,15.6,956.0,197.0
+2014/15,2014,Design and Technology - Electronics/Systems and Control,14.8,856.0,168.0
+2015/16,2015,Design and Technology - Electronics/Systems and Control,14.1,689.0,139.0
+2016/17,2016,Design and Technology - Electronics/Systems and Control,12.2,531.0,133.0
+2017/18,2017,Design and Technology - Electronics/Systems and Control,13.1,448.0,120.0
+2018/19,2018,Design and Technology - Electronics/Systems and Control,15.0,421.0,137.0
+2019/20,2019,Design and Technology - Electronics/Systems and Control,11.5,284.0,96.0
+2020/21,2020,Design and Technology - Electronics/Systems and Control,15.2,358.0,89.0
+2021/22,2021,Design and Technology - Electronics/Systems and Control,17.6,410.0,91.0
+2022/23,2022,Design and Technology - Electronics/Systems and Control,19.0,344.0,81.0
+2023/24,2023,Design and Technology - Electronics/Systems and Control,19.8,334.0,69.0
+2024/25,2024,Design and Technology - Electronics/Systems and Control,19.8,297.0,77.0
+2025/26,2025,Design and Technology - Electronics/Systems and Control,23.3,279.0,51.0
+2010/11,2010,Design and Technology - Food Technology,37.2,11758.0,1673.0
+2011/12,2011,Design and Technology - Food Technology,34.1,10456.0,1518.0
+2012/13,2012,Design and Technology - Food Technology,30.8,9293.0,1352.0
+2013/14,2013,Design and Technology - Food Technology,27.5,8167.0,1239.0
+2014/15,2014,Design and Technology - Food Technology,23.1,6684.0,1101.0
+2015/16,2015,Design and Technology - Food Technology,20.8,5721.0,953.0
+2016/17,2016,Design and Technology - Food Technology,17.6,4656.0,820.0
+2017/18,2017,Design and Technology - Food Technology,16.5,4249.0,733.0
+2018/19,2018,Design and Technology - Food Technology,17.0,4351.0,811.0
+2019/20,2019,Design and Technology - Food Technology,18.3,4669.0,818.0
+2020/21,2020,Design and Technology - Food Technology,18.4,4492.0,814.0
+2021/22,2021,Design and Technology - Food Technology,20.5,5180.0,908.0
+2022/23,2022,Design and Technology - Food Technology,21.0,5106.0,951.0
+2023/24,2023,Design and Technology - Food Technology,23.0,5559.0,1012.0
+2024/25,2024,Design and Technology - Food Technology,23.4,5679.0,1090.0
+2025/26,2025,Design and Technology - Food Technology,25.9,6082.0,1216.0
+2010/11,2010,Design and Technology - Graphics,22.4,4298.0,875.0
+2011/12,2011,Design and Technology - Graphics,20.4,3955.0,746.0
+2012/13,2012,Design and Technology - Graphics,19.8,3658.0,694.0
+2013/14,2013,Design and Technology - Graphics,18.0,3113.0,584.0
+2014/15,2014,Design and Technology - Graphics,17.4,2823.0,563.0
+2015/16,2015,Design and Technology - Graphics,17.2,2552.0,519.0
+2016/17,2016,Design and Technology - Graphics,17.1,2286.0,470.0
+2017/18,2017,Design and Technology - Graphics,16.9,1888.0,387.0
+2018/19,2018,Design and Technology - Graphics,19.3,1764.0,398.0
+2019/20,2019,Design and Technology - Graphics,21.9,1785.0,374.0
+2020/21,2020,Design and Technology - Graphics,26.0,1876.0,356.0
+2021/22,2021,Design and Technology - Graphics,25.6,1832.0,335.0
+2022/23,2022,Design and Technology - Graphics,27.9,1789.0,367.0
+2023/24,2023,Design and Technology - Graphics,31.0,1860.0,396.0
+2024/25,2024,Design and Technology - Graphics,33.3,1949.0,440.0
+2025/26,2025,Design and Technology - Graphics,33.9,1787.0,391.0
+2010/11,2010,Design and Technology - Other,32.9,5894.0,1032.0
+2011/12,2011,Design and Technology - Other,30.0,5054.0,928.0
+2012/13,2012,Design and Technology - Other,26.6,4220.0,816.0
+2013/14,2013,Design and Technology - Other,24.4,3706.0,738.0
+2014/15,2014,Design and Technology - Other,25.6,3665.0,761.0
+2015/16,2015,Design and Technology - Other,26.1,3445.0,713.0
+2016/17,2016,Design and Technology - Other,25.7,3344.0,711.0
+2017/18,2017,Design and Technology - Other,26.0,3256.0,638.0
+2018/19,2018,Design and Technology - Other,27.7,3340.0,705.0
+2019/20,2019,Design and Technology - Other,29.0,3337.0,695.0
+2020/21,2020,Design and Technology - Other,29.5,3465.0,724.0
+2021/22,2021,Design and Technology - Other,31.3,3595.0,713.0
+2022/23,2022,Design and Technology - Other,31.3,3317.0,602.0
+2023/24,2023,Design and Technology - Other,33.9,3524.0,656.0
+2024/25,2024,Design and Technology - Other,33.6,3118.0,600.0
+2025/26,2025,Design and Technology - Other,36.9,3333.0,647.0
+2010/11,2010,Design and Technology - Resistant Materials,20.8,5042.0,835.0
+2011/12,2011,Design and Technology - Resistant Materials,17.5,4179.0,755.0
+2012/13,2012,Design and Technology - Resistant Materials,15.6,3634.0,651.0
+2013/14,2013,Design and Technology - Resistant Materials,13.5,3114.0,547.0
+2014/15,2014,Design and Technology - Resistant Materials,11.6,2618.0,489.0
+2015/16,2015,Design and Technology - Resistant Materials,10.7,2228.0,443.0
+2016/17,2016,Design and Technology - Resistant Materials,9.8,1820.0,367.0
+2017/18,2017,Design and Technology - Resistant Materials,10.1,1622.0,365.0
+2018/19,2018,Design and Technology - Resistant Materials,11.3,1504.0,310.0
+2019/20,2019,Design and Technology - Resistant Materials,12.2,1389.0,307.0
+2020/21,2020,Design and Technology - Resistant Materials,13.4,1309.0,251.0
+2021/22,2021,Design and Technology - Resistant Materials,14.2,1346.0,242.0
+2022/23,2022,Design and Technology - Resistant Materials,17.3,1458.0,246.0
+2023/24,2023,Design and Technology - Resistant Materials,19.0,1538.0,270.0
+2024/25,2024,Design and Technology - Resistant Materials,18.4,1210.0,242.0
+2025/26,2025,Design and Technology - Resistant Materials,19.4,1183.0,260.0
+2010/11,2010,Design and Technology - Textiles,31.4,5944.0,970.0
+2011/12,2011,Design and Technology - Textiles,29.8,5301.0,852.0
+2012/13,2012,Design and Technology - Textiles,27.5,4762.0,820.0
+2013/14,2013,Design and Technology - Textiles,24.7,4189.0,758.0
+2014/15,2014,Design and Technology - Textiles,22.4,3589.0,673.0
+2015/16,2015,Design and Technology - Textiles,20.0,2869.0,564.0
+2016/17,2016,Design and Technology - Textiles,18.9,2488.0,499.0
+2017/18,2017,Design and Technology - Textiles,20.2,2300.0,468.0
+2018/19,2018,Design and Technology - Textiles,21.1,2146.0,429.0
+2019/20,2019,Design and Technology - Textiles,20.9,1885.0,403.0
+2020/21,2020,Design and Technology - Textiles,20.5,1688.0,348.0
+2021/22,2021,Design and Technology - Textiles,19.2,1676.0,349.0
+2022/23,2022,Design and Technology - Textiles,22.7,1899.0,423.0
+2023/24,2023,Design and Technology - Textiles,26.4,2125.0,450.0
+2024/25,2024,Design and Technology - Textiles,27.7,2248.0,507.0
+2025/26,2025,Design and Technology - Textiles,27.9,2116.0,515.0
+2010/11,2010,Drama,29.6,23739.0,4751.0
+2011/12,2011,Drama,28.5,23479.0,4785.0
+2012/13,2012,Drama,26.2,21269.0,4319.0
+2013/14,2013,Drama,25.5,20294.0,4057.0
+2014/15,2014,Drama,23.9,18315.0,3689.0
+2015/16,2015,Drama,22.6,16691.0,3469.0
+2016/17,2016,Drama,21.5,15511.0,3371.0
+2017/18,2017,Drama,20.0,14078.0,3173.0
+2018/19,2018,Drama,20.6,14793.0,3254.0
+2019/20,2019,Drama,20.8,15124.0,3330.0
+2020/21,2020,Drama,20.9,15742.0,3330.0
+2021/22,2021,Drama,20.1,15388.0,3254.0
+2022/23,2022,Drama,19.1,14656.0,3177.0
+2023/24,2023,Drama,18.8,14229.0,3193.0
+2024/25,2024,Drama,18.3,13668.0,3246.0
+2025/26,2025,Drama,19.7,14552.0,3531.0
+2010/11,2010,Engineering,16.5,1142.0,279.0
+2011/12,2011,Engineering,15.4,1152.0,269.0
+2012/13,2012,Engineering,13.9,1071.0,216.0
+2013/14,2013,Engineering,12.7,973.0,199.0
+2014/15,2014,Engineering,14.8,1282.0,222.0
+2015/16,2015,Engineering,12.5,1019.0,149.0
+2016/17,2016,Engineering,9.8,745.0,132.0
+2017/18,2017,Engineering,8.4,679.0,145.0
+2018/19,2018,Engineering,10.2,866.0,161.0
+2019/20,2019,Engineering,9.0,810.0,144.0
+2020/21,2020,Engineering,11.1,1029.0,156.0
+2021/22,2021,Engineering,10.5,1033.0,188.0
+2022/23,2022,Engineering,12.2,1194.0,228.0
+2023/24,2023,Engineering,13.1,1276.0,201.0
+2024/25,2024,Engineering,12.2,1188.0,220.0
+2025/26,2025,Engineering,14.0,1373.0,255.0
+2010/11,2010,English,12.5,51788.0,6938.0
+2011/12,2011,English,11.2,46703.0,6466.0
+2012/13,2012,English,10.4,44188.0,6379.0
+2013/14,2013,English,10.1,43166.0,6352.0
+2014/15,2014,English,9.7,42327.0,6176.0
+2015/16,2015,English,9.5,41359.0,6092.0
+2016/17,2016,English,8.7,38166.0,5804.0
+2017/18,2017,English,8.7,38551.0,5839.0
+2018/19,2018,English,8.5,38860.0,6095.0
+2019/20,2019,English,8.1,37633.0,5763.0
+2020/21,2020,English,7.9,38457.0,5670.0
+2021/22,2021,English,7.3,36124.0,5597.0
+2022/23,2022,English,7.3,35642.0,6272.0
+2023/24,2023,English,7.8,38389.0,6773.0
+2024/25,2024,English,8.1,39270.0,7282.0
+2025/26,2025,English,8.8,43217.0,8180.0
+2010/11,2010,French,19.9,24109.0,3298.0
+2011/12,2011,French,18.9,23483.0,3299.0
+2012/13,2012,French,17.8,21945.0,3102.0
+2013/14,2013,French,16.5,20008.0,2880.0
+2014/15,2014,French,15.9,18436.0,2686.0
+2015/16,2015,French,15.2,16709.0,2552.0
+2016/17,2016,French,15.2,16405.0,2431.0
+2017/18,2017,French,15.6,16394.0,2468.0
+2018/19,2018,French,16.4,17257.0,2607.0
+2019/20,2019,French,16.3,16902.0,2513.0
+2020/21,2020,French,16.9,17746.0,2560.0
+2021/22,2021,French,18.2,19350.0,2685.0
+2022/23,2022,French,20.1,20876.0,2969.0
+2023/24,2023,French,20.9,21333.0,3163.0
+2024/25,2024,French,21.5,21332.0,3162.0
+2025/26,2025,French,22.5,21449.0,3259.0
+2010/11,2010,General/Combined Science,4.9,17943.0,2278.0
+2011/12,2011,General/Combined Science,4.2,15143.0,2115.0
+2012/13,2012,General/Combined Science,3.7,13280.0,1989.0
+2013/14,2013,General/Combined Science,3.2,11213.0,1721.0
+2014/15,2014,General/Combined Science,3.1,10763.0,1631.0
+2015/16,2015,General/Combined Science,2.9,10013.0,1617.0
+2016/17,2016,General/Combined Science,2.4,8480.0,1565.0
+2017/18,2017,General/Combined Science,2.5,8909.0,1572.0
+2018/19,2018,General/Combined Science,2.5,9186.0,1621.0
+2019/20,2019,General/Combined Science,2.5,9195.0,1600.0
+2020/21,2020,General/Combined Science,2.4,9377.0,1631.0
+2021/22,2021,General/Combined Science,2.2,8770.0,1635.0
+2022/23,2022,General/Combined Science,2.4,9686.0,2043.0
+2023/24,2023,General/Combined Science,2.9,11719.0,2399.0
+2024/25,2024,General/Combined Science,3.4,13723.0,2663.0
+2025/26,2025,General/Combined Science,4.2,17427.0,3319.0
+2010/11,2010,Geography,11.3,13653.0,3278.0
+2011/12,2011,Geography,11.0,14103.0,3493.0
+2012/13,2012,Geography,10.7,14292.0,3594.0
+2013/14,2013,Geography,10.5,14502.0,3818.0
+2014/15,2014,Geography,11.2,15979.0,3982.0
+2015/16,2015,Geography,12.0,17437.0,4428.0
+2016/17,2016,Geography,12.4,18609.0,4631.0
+2017/18,2017,Geography,12.5,19055.0,4500.0
+2018/19,2018,Geography,11.4,18164.0,4527.0
+2019/20,2019,Geography,11.1,18035.0,4323.0
+2020/21,2020,Geography,10.4,17922.0,4261.0
+2021/22,2021,Geography,9.6,17284.0,4185.0
+2022/23,2022,Geography,10.8,19379.0,4794.0
+2023/24,2023,Geography,12.1,21524.0,5110.0
+2024/25,2024,Geography,12.8,22794.0,5612.0
+2025/26,2025,Geography,13.1,23511.0,5767.0
+2010/11,2010,German,23.7,9343.0,1651.0
+2011/12,2011,German,23.3,9050.0,1585.0
+2012/13,2012,German,21.5,8155.0,1440.0
+2013/14,2013,German,22.1,8132.0,1409.0
+2014/15,2014,German,20.3,7230.0,1326.0
+2015/16,2015,German,19.1,6374.0,1156.0
+2016/17,2016,German,18.2,5689.0,1051.0
+2017/18,2017,German,18.0,5416.0,972.0
+2018/19,2018,German,18.3,5237.0,928.0
+2019/20,2019,German,18.1,5035.0,879.0
+2020/21,2020,German,18.0,4860.0,816.0
+2021/22,2021,German,18.8,4808.0,762.0
+2022/23,2022,German,19.8,4969.0,841.0
+2023/24,2023,German,20.0,4824.0,806.0
+2024/25,2024,German,21.7,5094.0,848.0
+2025/26,2025,German,22.2,4940.0,858.0
+2010/11,2010,History,11.4,15170.0,3383.0
+2011/12,2011,History,11.3,15890.0,3669.0
+2012/13,2012,History,10.5,15470.0,3679.0
+2013/14,2013,History,10.3,15460.0,3694.0
+2014/15,2014,History,9.7,15082.0,3669.0
+2015/16,2015,History,9.5,14808.0,3742.0
+2016/17,2016,History,8.6,13768.0,3605.0
+2017/18,2017,History,8.8,14344.0,3705.0
+2018/19,2018,History,8.7,14879.0,3730.0
+2019/20,2019,History,8.3,14501.0,3681.0
+2020/21,2020,History,8.0,14458.0,3549.0
+2021/22,2021,History,7.4,13965.0,3546.0
+2022/23,2022,History,6.8,12985.0,3511.0
+2023/24,2023,History,6.6,12565.0,3446.0
+2024/25,2024,History,6.5,12349.0,3536.0
+2025/26,2025,History,7.4,14225.0,4069.0
+2010/11,2010,ICT,45.7,73643.0,9967.0
+2011/12,2011,ICT,43.2,68061.0,9349.0
+2012/13,2012,ICT,40.7,59825.0,8379.0
+2013/14,2013,ICT,38.1,50930.0,7567.0
+2014/15,2014,ICT,36.2,41284.0,6391.0
+2015/16,2015,ICT,34.2,32914.0,5509.0
+2016/17,2016,ICT,32.7,26717.0,4730.0
+2017/18,2017,ICT,32.3,22585.0,4250.0
+2018/19,2018,ICT,31.3,20082.0,3808.0
+2019/20,2019,ICT,30.5,17852.0,3436.0
+2020/21,2020,ICT,31.5,13983.0,2786.0
+2021/22,2021,ICT,30.8,13394.0,2837.0
+2022/23,2022,ICT,30.4,11771.0,2589.0
+2023/24,2023,ICT,31.1,10918.0,2314.0
+2024/25,2024,ICT,29.4,9720.0,2267.0
+2025/26,2025,ICT,30.3,9471.0,2268.0
+2010/11,2010,Mathematics,16.6,67319.0,7633.0
+2011/12,2011,Mathematics,14.5,59835.0,7053.0
+2012/13,2012,Mathematics,13.0,54965.0,6610.0
+2013/14,2013,Mathematics,12.0,51254.0,6162.0
+2014/15,2014,Mathematics,11.7,50784.0,6181.0
+2015/16,2015,Mathematics,11.7,51659.0,6114.0
+2016/17,2016,Mathematics,11.6,51850.0,6314.0
+2017/18,2017,Mathematics,11.8,53179.0,6385.0
+2018/19,2018,Mathematics,11.7,55011.0,6403.0
+2019/20,2019,Mathematics,11.8,56206.0,6521.0
+2020/21,2020,Mathematics,11.7,56999.0,6431.0
+2021/22,2021,Mathematics,10.9,54370.0,5936.0
+2022/23,2022,Mathematics,10.8,53949.0,6517.0
+2023/24,2023,Mathematics,11.4,56569.0,6745.0
+2024/25,2024,Mathematics,12.2,60430.0,7723.0
+2025/26,2025,Mathematics,12.9,63945.0,8516.0
+2010/11,2010,Media Studies,73.1,24906.0,4852.0
+2011/12,2011,Media Studies,69.7,22863.0,4438.0
+2012/13,2012,Media Studies,68.1,21988.0,4216.0
+2013/14,2013,Media Studies,66.7,21570.0,4125.0
+2014/15,2014,Media Studies,66.1,20753.0,4011.0
+2015/16,2015,Media Studies,65.5,18834.0,3583.0
+2016/17,2016,Media Studies,61.9,16773.0,3275.0
+2017/18,2017,Media Studies,60.5,15431.0,3029.0
+2018/19,2018,Media Studies,61.0,15234.0,2801.0
+2019/20,2019,Media Studies,59.6,14088.0,2683.0
+2020/21,2020,Media Studies,59.3,13442.0,2547.0
+2021/22,2021,Media Studies,59.0,13440.0,2572.0
+2022/23,2022,Media Studies,59.6,13646.0,2663.0
+2023/24,2023,Media Studies,58.4,12799.0,2548.0
+2024/25,2024,Media Studies,58.1,12563.0,2566.0
+2025/26,2025,Media Studies,58.2,11949.0,2575.0
+2010/11,2010,Music,9.6,7563.0,1139.0
+2011/12,2011,Music,7.7,6173.0,1023.0
+2012/13,2012,Music,6.8,5539.0,991.0
+2013/14,2013,Music,5.8,4599.0,873.0
+2014/15,2014,Music,5.0,3979.0,788.0
+2015/16,2015,Music,4.4,3281.0,763.0
+2016/17,2016,Music,3.8,2763.0,717.0
+2017/18,2017,Music,4.1,2917.0,763.0
+2018/19,2018,Music,4.2,2986.0,846.0
+2019/20,2019,Music,4.5,3200.0,899.0
+2020/21,2020,Music,5.2,3855.0,1025.0
+2021/22,2021,Music,5.2,4068.0,1074.0
+2022/23,2022,Music,5.7,4416.0,1242.0
+2023/24,2023,Music,6.3,4899.0,1417.0
+2024/25,2024,Music,6.7,5251.0,1547.0
+2025/26,2025,Music,7.7,5966.0,1695.0
+2010/11,2010,Other Humanities,91.4,35564.0,6259.0
+2011/12,2011,Other Humanities,90.2,31875.0,5889.0
+2012/13,2012,Other Humanities,88.7,28086.0,5338.0
+2013/14,2013,Other Humanities,86.3,23764.0,4782.0
+2014/15,2014,Other Humanities,84.8,20621.0,4138.0
+2015/16,2015,Other Humanities,83.0,18395.0,3751.0
+2016/17,2016,Other Humanities,82.7,16454.0,3259.0
+2017/18,2017,Other Humanities,81.3,14023.0,2768.0
+2018/19,2018,Other Humanities,78.5,12711.0,2581.0
+2019/20,2019,Other Humanities,76.9,11739.0,2339.0
+2020/21,2020,Other Humanities,79.2,13092.0,2548.0
+2021/22,2021,Other Humanities,77.1,11828.0,2176.0
+2022/23,2022,Other Humanities,73.4,10438.0,2047.0
+2023/24,2023,Other Humanities,73.2,10186.0,1968.0
+2024/25,2024,Other Humanities,72.8,10074.0,2063.0
+2025/26,2025,Other Humanities,73.8,10932.0,2132.0
+2010/11,2010,Other Modern Foreign Language,55.5,10985.0,1582.0
+2011/12,2011,Other Modern Foreign Language,54.0,10464.0,1537.0
+2012/13,2012,Other Modern Foreign Language,51.5,9549.0,1435.0
+2013/14,2013,Other Modern Foreign Language,50.0,9389.0,1413.0
+2014/15,2014,Other Modern Foreign Language,47.2,7628.0,1180.0
+2015/16,2015,Other Modern Foreign Language,48.0,7044.0,1085.0
+2016/17,2016,Other Modern Foreign Language,45.1,6385.0,1013.0
+2017/18,2017,Other Modern Foreign Language,44.6,5831.0,859.0
+2018/19,2018,Other Modern Foreign Language,42.7,5684.0,831.0
+2019/20,2019,Other Modern Foreign Language,39.6,4814.0,760.0
+2020/21,2020,Other Modern Foreign Language,40.7,5426.0,786.0
+2021/22,2021,Other Modern Foreign Language,39.1,5190.0,762.0
+2022/23,2022,Other Modern Foreign Language,40.1,5535.0,802.0
+2023/24,2023,Other Modern Foreign Language,40.7,5628.0,848.0
+2024/25,2024,Other Modern Foreign Language,41.9,5754.0,897.0
+2025/26,2025,Other Modern Foreign Language,44.9,6185.0,932.0
+2010/11,2010,Other Science,13.6,1608.0,333.0
+2011/12,2011,Other Science,12.8,1461.0,330.0
+2012/13,2012,Other Science,13.4,1331.0,317.0
+2013/14,2013,Other Science,10.4,1008.0,250.0
+2014/15,2014,Other Science,11.1,1108.0,267.0
+2015/16,2015,Other Science,10.3,978.0,236.0
+2016/17,2016,Other Science,12.2,937.0,199.0
+2017/18,2017,Other Science,11.9,858.0,202.0
+2018/19,2018,Other Science,10.1,735.0,204.0
+2019/20,2019,Other Science,8.9,681.0,181.0
+2020/21,2020,Other Science,8.6,713.0,169.0
+2021/22,2021,Other Science,11.7,983.0,210.0
+2022/23,2022,Other Science,13.4,1178.0,289.0
+2023/24,2023,Other Science,11.2,1076.0,257.0
+2024/25,2024,Other Science,11.3,1141.0,274.0
+2025/26,2025,Other Science,13.4,1445.0,314.0
+2010/11,2010,Other Social Studies,36.2,20774.0,3910.0
+2011/12,2011,Other Social Studies,33.9,20147.0,3809.0
+2012/13,2012,Other Social Studies,32.2,19571.0,3576.0
+2013/14,2013,Other Social Studies,31.8,19922.0,3618.0
+2014/15,2014,Other Social Studies,32.7,20814.0,3761.0
+2015/16,2015,Other Social Studies,32.4,20396.0,3506.0
+2016/17,2016,Other Social Studies,27.7,17170.0,3120.0
+2017/18,2017,Other Social Studies,27.5,16466.0,3084.0
+2018/19,2018,Other Social Studies,27.6,16951.0,3122.0
+2019/20,2019,Other Social Studies,27.5,16941.0,3191.0
+2020/21,2020,Other Social Studies,28.3,18346.0,3246.0
+2021/22,2021,Other Social Studies,27.7,19337.0,3607.0
+2022/23,2022,Other Social Studies,28.5,20849.0,3965.0
+2023/24,2023,Other Social Studies,28.1,20289.0,3850.0
+2024/25,2024,Other Social Studies,28.6,21019.0,3963.0
+2025/26,2025,Other Social Studies,29.6,22476.0,4271.0
+2010/11,2010,PE/Sports,11.2,31892.0,4728.0
+2011/12,2011,PE/Sports,9.6,27419.0,4214.0
+2012/13,2012,PE/Sports,8.3,23713.0,3727.0
+2013/14,2013,PE/Sports,7.1,19830.0,3304.0
+2014/15,2014,PE/Sports,6.1,16827.0,3064.0
+2015/16,2015,PE/Sports,5.3,13855.0,2818.0
+2016/17,2016,PE/Sports,4.1,10675.0,2459.0
+2017/18,2017,PE/Sports,3.9,9977.0,2371.0
+2018/19,2018,PE/Sports,3.7,9433.0,2451.0
+2019/20,2019,PE/Sports,3.5,9129.0,2362.0
+2020/21,2020,PE/Sports,3.8,9797.0,2398.0
+2021/22,2021,PE/Sports,3.6,9495.0,2306.0
+2022/23,2022,PE/Sports,3.6,9532.0,2446.0
+2023/24,2023,PE/Sports,3.6,9562.0,2328.0
+2024/25,2024,PE/Sports,4.2,10932.0,2520.0
+2025/26,2025,PE/Sports,5.4,13771.0,2953.0
+2010/11,2010,Physics,24.6,7774.0,1626.0
+2011/12,2011,Physics,23.9,8214.0,1685.0
+2012/13,2012,Physics,23.2,8444.0,1803.0
+2013/14,2013,Physics,22.3,8394.0,1782.0
+2014/15,2014,Physics,23.7,9163.0,1946.0
+2015/16,2015,Physics,24.6,9576.0,2065.0
+2016/17,2016,Physics,24.1,9582.0,2074.0
+2017/18,2017,Physics,24.6,9823.0,2159.0
+2018/19,2018,Physics,24.5,10132.0,2165.0
+2019/20,2019,Physics,25.6,10706.0,2324.0
+2020/21,2020,Physics,26.2,10943.0,2326.0
+2021/22,2021,Physics,26.3,10847.0,2276.0
+2022/23,2022,Physics,26.4,10409.0,2291.0
+2023/24,2023,Physics,26.2,10180.0,2179.0
+2024/25,2024,Physics,27.4,10515.0,2273.0
+2025/26,2025,Physics,27.9,10131.0,2265.0
+2010/11,2010,Religious Education,28.2,30029.0,7381.0
+2011/12,2011,Religious Education,27.2,29620.0,7388.0
+2012/13,2012,Religious Education,25.8,28173.0,7305.0
+2013/14,2013,Religious Education,25.1,27222.0,7119.0
+2014/15,2014,Religious Education,24.7,26910.0,7143.0
+2015/16,2015,Religious Education,24.8,26744.0,7264.0
+2016/17,2016,Religious Education,24.2,25980.0,7273.0
+2017/18,2017,Religious Education,23.7,24759.0,6753.0
+2018/19,2018,Religious Education,23.8,25091.0,6959.0
+2019/20,2019,Religious Education,25.3,27066.0,7440.0
+2020/21,2020,Religious Education,24.7,27217.0,7393.0
+2021/22,2021,Religious Education,24.8,28356.0,7564.0
+2022/23,2022,Religious Education,25.4,29192.0,7712.0
+2023/24,2023,Religious Education,26.0,29718.0,8038.0
+2024/25,2024,Religious Education,26.9,30979.0,8552.0
+2025/26,2025,Religious Education,28.0,32122.0,8891.0
+2010/11,2010,Spanish,38.5,16676.0,2815.0
+2011/12,2011,Spanish,38.1,18382.0,2958.0
+2012/13,2012,Spanish,38.9,20156.0,3083.0
+2013/14,2013,Spanish,38.1,20548.0,3146.0
+2014/15,2014,Spanish,36.6,21255.0,3188.0
+2015/16,2015,Spanish,36.6,21908.0,3165.0
+2016/17,2016,Spanish,35.5,21940.0,3032.0
+2017/18,2017,Spanish,36.1,23254.0,3150.0
+2018/19,2018,Spanish,36.5,25082.0,3251.0
+2019/20,2019,Spanish,35.9,25955.0,3314.0
+2020/21,2020,Spanish,36.9,28420.0,3479.0
+2021/22,2021,Spanish,36.1,29652.0,3580.0
+2022/23,2022,Spanish,37.9,31931.0,3973.0
+2023/24,2023,Spanish,39.5,33654.0,4109.0
+2024/25,2024,Spanish,40.2,35271.0,4325.0
+2025/26,2025,Spanish,40.9,36921.0,4543.0

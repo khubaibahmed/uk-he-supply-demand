@@ -1,0 +1,16 @@
+group,key,family,defined_at,codes,in_core_comparison,definition
+Computing,computing,STEM,CAH1,CAH11,True,"Whole of CAH11: computer science, software engineering, artificial intelligence, information systems and technology, computer games and animation, business computing."
+Physical sciences,physical_sciences,STEM,CAH3,"CAH07-01-01, CAH07-01-02, CAH07-02-01, CAH07-04-01, CAH07-04-04",True,"Physics, astronomy and chemistry plus the two non-specific physical science lines. Deliberately excludes CAH07-04-02 forensic and archaeological sciences and CAH07-04-03 sciences (non-specific), which the CAH1 group would otherwise sweep in."
+Engineering,engineering,STEM,CAH3,"CAH10-01-01, CAH10-01-02, CAH10-01-03, CAH10-01-04, CAH10-01-05, CAH10-01-06, CAH10-01-07, CAH10-01-08, CAH10-01-09, CAH10-01-10",True,"All ten engineering disciplines in CAH10-01. The CAH10-03 technology lines (materials, polymers and textiles, maritime technology, biotechnology) are not engineering degrees and are excluded."
+Medicine,medicine,Health,CAH3,"CAH01-01-02, CAH01-01-03",True,"Medicine only. Excludes dentistry (CAH01-01-04) and medical sciences (CAH01-01-01), and contains no nursing, midwifery or allied health professions -- those sit in CAH02 and are reported separately."
+Mathematical sciences,mathematical_sciences,STEM,CAH1,CAH09,False,"Mathematics, statistics and operational research."
+Nursing and midwifery,nursing_midwifery,Health,CAH3,"CAH02-04-01, CAH02-04-02, CAH02-04-03, CAH02-04-04, CAH02-04-05, CAH02-04-06, CAH02-04-07, CAH02-04-08, CAH02-04-09",True,"The CAH02-04 nursing and midwifery lines, held apart from medicine."
+Health and care (allied),allied_health,Health,CAH1,CAH02,False,"Whole of CAH02, subjects allied to medicine: pharmacy, nursing and midwifery, biomedical and healthcare science, physiotherapy, nutrition, occupational therapy and counselling."
+Psychology,psychology,Social sciences,CAH1,CAH04,True,Whole of CAH04.
+Business and management,business,Social sciences,CAH1,CAH17,True,"Whole of CAH17, including accounting, finance and marketing."
+Creative arts and design,creative_arts,Arts and humanities,CAH1,CAH25,True,"Whole of CAH25: art, design, music, drama, dance, film and photography."
+Biological and sport sciences,biological_sciences,STEM,CAH1,CAH03,False,Whole of CAH03.
+Social sciences,social_sciences,Social sciences,CAH1,CAH15,False,"Whole of CAH15: sociology, politics, economics, social policy."
+Law,law,Social sciences,CAH1,CAH16,False,Whole of CAH16.
+Humanities and languages,humanities,Arts and humanities,CAH1,"CAH19, CAH20",False,"Language and area studies (CAH19) with history, philosophy and religion (CAH20)."
+Education and teaching,education,Social sciences,CAH1,CAH22,False,"Whole of CAH22, including undergraduate teacher training."

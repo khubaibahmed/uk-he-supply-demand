@@ -1,0 +1,631 @@
+group_key,year,domicile_group,domicile,applications,offers,acceptances,group_label,family
+allied_health,2019,International,EU (excluding UK),15080,8035,1920,Health and care (allied),Health
+allied_health,2019,International,Not EU,19665,11520,2145,Health and care (allied),Health
+allied_health,2019,UK,England,247310,125305,48795,Health and care (allied),Health
+allied_health,2019,UK,Northern Ireland,15120,6460,2135,Health and care (allied),Health
+allied_health,2019,UK,Scotland,26140,11575,5270,Health and care (allied),Health
+allied_health,2019,UK,Wales,14370,6410,2825,Health and care (allied),Health
+allied_health,2020,International,EU (excluding UK),15270,8160,2065,Health and care (allied),Health
+allied_health,2020,International,Not EU,22625,12860,2640,Health and care (allied),Health
+allied_health,2020,UK,England,271250,141570,56880,Health and care (allied),Health
+allied_health,2020,UK,Northern Ireland,15245,7460,2565,Health and care (allied),Health
+allied_health,2020,UK,Scotland,29735,12880,6445,Health and care (allied),Health
+allied_health,2020,UK,Wales,15060,6790,3140,Health and care (allied),Health
+allied_health,2021,International,EU (excluding UK),12575,5690,1355,Health and care (allied),Health
+allied_health,2021,International,Not EU,28620,13725,2780,Health and care (allied),Health
+allied_health,2021,UK,England,327050,161970,58785,Health and care (allied),Health
+allied_health,2021,UK,Northern Ireland,18345,7725,2600,Health and care (allied),Health
+allied_health,2021,UK,Scotland,35870,14395,6455,Health and care (allied),Health
+allied_health,2021,UK,Wales,18970,8215,3455,Health and care (allied),Health
+allied_health,2022,International,EU (excluding UK),11465,4920,1205,Health and care (allied),Health
+allied_health,2022,International,Not EU,36030,14550,3185,Health and care (allied),Health
+allied_health,2022,UK,England,324025,149255,55630,Health and care (allied),Health
+allied_health,2022,UK,Northern Ireland,17275,7275,2400,Health and care (allied),Health
+allied_health,2022,UK,Scotland,33115,14175,6305,Health and care (allied),Health
+allied_health,2022,UK,Wales,17260,7385,2925,Health and care (allied),Health
+allied_health,2023,International,EU (excluding UK),10610,4990,1130,Health and care (allied),Health
+allied_health,2023,International,Not EU,37955,15360,3320,Health and care (allied),Health
+allied_health,2023,UK,England,294505,144435,55990,Health and care (allied),Health
+allied_health,2023,UK,Northern Ireland,15490,7060,2240,Health and care (allied),Health
+allied_health,2023,UK,Scotland,27745,13985,5980,Health and care (allied),Health
+allied_health,2023,UK,Wales,13835,6390,2580,Health and care (allied),Health
+allied_health,2024,International,EU (excluding UK),9675,4770,995,Health and care (allied),Health
+allied_health,2024,International,Not EU,37225,17005,3530,Health and care (allied),Health
+allied_health,2024,UK,England,282930,152725,57325,Health and care (allied),Health
+allied_health,2024,UK,Northern Ireland,14880,7670,2250,Health and care (allied),Health
+allied_health,2024,UK,Scotland,27590,14830,6090,Health and care (allied),Health
+allied_health,2024,UK,Wales,13690,6665,2660,Health and care (allied),Health
+allied_health,2025,International,EU (excluding UK),10850,5405,1080,Health and care (allied),Health
+allied_health,2025,International,Not EU,41560,19125,3780,Health and care (allied),Health
+allied_health,2025,UK,England,291250,162350,60165,Health and care (allied),Health
+allied_health,2025,UK,Northern Ireland,14595,7975,2215,Health and care (allied),Health
+allied_health,2025,UK,Scotland,28605,15915,6090,Health and care (allied),Health
+allied_health,2025,UK,Wales,13890,6990,2660,Health and care (allied),Health
+biological_sciences,2019,International,EU (excluding UK),11175,8150,1630,Biological and sport sciences,STEM
+biological_sciences,2019,International,Not EU,13740,10080,1650,Biological and sport sciences,STEM
+biological_sciences,2019,UK,England,117720,100665,26035,Biological and sport sciences,STEM
+biological_sciences,2019,UK,Northern Ireland,5310,4580,810,Biological and sport sciences,STEM
+biological_sciences,2019,UK,Scotland,9920,6445,1725,Biological and sport sciences,STEM
+biological_sciences,2019,UK,Wales,6365,5605,1500,Biological and sport sciences,STEM
+biological_sciences,2020,International,EU (excluding UK),11275,7965,1685,Biological and sport sciences,STEM
+biological_sciences,2020,International,Not EU,15670,11530,1955,Biological and sport sciences,STEM
+biological_sciences,2020,UK,England,117655,100315,26320,Biological and sport sciences,STEM
+biological_sciences,2020,UK,Northern Ireland,5310,4580,880,Biological and sport sciences,STEM
+biological_sciences,2020,UK,Scotland,10425,6555,1885,Biological and sport sciences,STEM
+biological_sciences,2020,UK,Wales,6785,5990,1615,Biological and sport sciences,STEM
+biological_sciences,2021,International,EU (excluding UK),6315,4600,770,Biological and sport sciences,STEM
+biological_sciences,2021,International,Not EU,18400,12460,2085,Biological and sport sciences,STEM
+biological_sciences,2021,UK,England,127125,108250,26965,Biological and sport sciences,STEM
+biological_sciences,2021,UK,Northern Ireland,5255,4520,905,Biological and sport sciences,STEM
+biological_sciences,2021,UK,Scotland,11875,7430,2090,Biological and sport sciences,STEM
+biological_sciences,2021,UK,Wales,7485,6595,1645,Biological and sport sciences,STEM
+biological_sciences,2022,International,EU (excluding UK),5060,3555,585,Biological and sport sciences,STEM
+biological_sciences,2022,International,Not EU,19510,12285,2220,Biological and sport sciences,STEM
+biological_sciences,2022,UK,England,129435,105390,26125,Biological and sport sciences,STEM
+biological_sciences,2022,UK,Northern Ireland,5615,4645,885,Biological and sport sciences,STEM
+biological_sciences,2022,UK,Scotland,12595,7825,2095,Biological and sport sciences,STEM
+biological_sciences,2022,UK,Wales,7530,6355,1705,Biological and sport sciences,STEM
+biological_sciences,2023,International,EU (excluding UK),4930,3430,545,Biological and sport sciences,STEM
+biological_sciences,2023,International,Not EU,20785,12535,2160,Biological and sport sciences,STEM
+biological_sciences,2023,UK,England,122225,102350,25010,Biological and sport sciences,STEM
+biological_sciences,2023,UK,Northern Ireland,5610,4835,820,Biological and sport sciences,STEM
+biological_sciences,2023,UK,Scotland,11795,7830,2015,Biological and sport sciences,STEM
+biological_sciences,2023,UK,Wales,7210,6305,1595,Biological and sport sciences,STEM
+biological_sciences,2024,International,EU (excluding UK),4575,3280,500,Biological and sport sciences,STEM
+biological_sciences,2024,International,Not EU,20160,12785,2070,Biological and sport sciences,STEM
+biological_sciences,2024,UK,England,121675,104460,24650,Biological and sport sciences,STEM
+biological_sciences,2024,UK,Northern Ireland,5415,4620,795,Biological and sport sciences,STEM
+biological_sciences,2024,UK,Scotland,12630,9200,2280,Biological and sport sciences,STEM
+biological_sciences,2024,UK,Wales,6995,6140,1480,Biological and sport sciences,STEM
+biological_sciences,2025,International,EU (excluding UK),4740,3515,530,Biological and sport sciences,STEM
+biological_sciences,2025,International,Not EU,21505,14165,2175,Biological and sport sciences,STEM
+biological_sciences,2025,UK,England,117860,101775,24450,Biological and sport sciences,STEM
+biological_sciences,2025,UK,Northern Ireland,5505,4750,840,Biological and sport sciences,STEM
+biological_sciences,2025,UK,Scotland,12510,9250,2265,Biological and sport sciences,STEM
+biological_sciences,2025,UK,Wales,6900,6055,1525,Biological and sport sciences,STEM
+business,2019,International,EU (excluding UK),37460,28515,5830,Business and management,Social sciences
+business,2019,International,Not EU,75160,54725,10275,Business and management,Social sciences
+business,2019,UK,England,197225,165670,51590,Business and management,Social sciences
+business,2019,UK,Northern Ireland,9950,9135,1775,Business and management,Social sciences
+business,2019,UK,Scotland,19950,13055,4000,Business and management,Social sciences
+business,2019,UK,Wales,7780,6845,1845,Business and management,Social sciences
+business,2020,International,EU (excluding UK),36300,28365,5780,Business and management,Social sciences
+business,2020,International,Not EU,81495,59940,12535,Business and management,Social sciences
+business,2020,UK,England,202080,169690,53295,Business and management,Social sciences
+business,2020,UK,Northern Ireland,9565,8725,1975,Business and management,Social sciences
+business,2020,UK,Scotland,18620,12570,4000,Business and management,Social sciences
+business,2020,UK,Wales,7520,6630,1850,Business and management,Social sciences
+business,2021,International,EU (excluding UK),19070,13630,4415,Business and management,Social sciences
+business,2021,International,Not EU,86990,58580,12855,Business and management,Social sciences
+business,2021,UK,England,222635,185650,58580,Business and management,Social sciences
+business,2021,UK,Northern Ireland,9810,8920,1930,Business and management,Social sciences
+business,2021,UK,Scotland,20195,13645,4100,Business and management,Social sciences
+business,2021,UK,Wales,8025,6930,1765,Business and management,Social sciences
+business,2022,International,EU (excluding UK),16085,10620,1920,Business and management,Social sciences
+business,2022,International,Not EU,96650,57765,17300,Business and management,Social sciences
+business,2022,UK,England,232480,186160,64185,Business and management,Social sciences
+business,2022,UK,Northern Ireland,9565,8500,1800,Business and management,Social sciences
+business,2022,UK,Scotland,18390,12590,3615,Business and management,Social sciences
+business,2022,UK,Wales,8040,6620,1640,Business and management,Social sciences
+business,2023,International,EU (excluding UK),15985,10665,1730,Business and management,Social sciences
+business,2023,International,Not EU,98765,58565,15585,Business and management,Social sciences
+business,2023,UK,England,230880,186515,65950,Business and management,Social sciences
+business,2023,UK,Northern Ireland,9300,8390,1545,Business and management,Social sciences
+business,2023,UK,Scotland,18470,13095,3815,Business and management,Social sciences
+business,2023,UK,Wales,7510,6330,1580,Business and management,Social sciences
+business,2024,International,EU (excluding UK),15255,10810,1720,Business and management,Social sciences
+business,2024,International,Not EU,94510,61650,14255,Business and management,Social sciences
+business,2024,UK,England,228620,188935,68940,Business and management,Social sciences
+business,2024,UK,Northern Ireland,9375,8610,1500,Business and management,Social sciences
+business,2024,UK,Scotland,20345,15790,4325,Business and management,Social sciences
+business,2024,UK,Wales,7640,6540,1650,Business and management,Social sciences
+business,2025,International,EU (excluding UK),15315,11035,1760,Business and management,Social sciences
+business,2025,International,Not EU,93755,63985,15955,Business and management,Social sciences
+business,2025,UK,England,243355,200045,67105,Business and management,Social sciences
+business,2025,UK,Northern Ireland,10040,9235,1705,Business and management,Social sciences
+business,2025,UK,Scotland,22400,17075,4365,Business and management,Social sciences
+business,2025,UK,Wales,7895,6600,1745,Business and management,Social sciences
+computing,2019,International,EU (excluding UK),16765,11865,2760,Computing,STEM
+computing,2019,International,Not EU,22910,14475,2510,Computing,STEM
+computing,2019,UK,England,87575,69305,20655,Computing,STEM
+computing,2019,UK,Northern Ireland,6510,5815,1115,Computing,STEM
+computing,2019,UK,Scotland,11420,8435,2675,Computing,STEM
+computing,2019,UK,Wales,3830,3275,995,Computing,STEM
+computing,2020,International,EU (excluding UK),15960,11180,2585,Computing,STEM
+computing,2020,International,Not EU,26945,16685,3235,Computing,STEM
+computing,2020,UK,England,89700,71410,21825,Computing,STEM
+computing,2020,UK,Northern Ireland,5965,5335,1260,Computing,STEM
+computing,2020,UK,Scotland,10690,8145,2780,Computing,STEM
+computing,2020,UK,Wales,3945,3375,1015,Computing,STEM
+computing,2021,International,EU (excluding UK),6360,3930,725,Computing,STEM
+computing,2021,International,Not EU,33325,18690,3625,Computing,STEM
+computing,2021,UK,England,94965,74060,21855,Computing,STEM
+computing,2021,UK,Northern Ireland,5480,4885,1085,Computing,STEM
+computing,2021,UK,Scotland,11055,8380,2695,Computing,STEM
+computing,2021,UK,Wales,3900,3240,930,Computing,STEM
+computing,2022,International,EU (excluding UK),5260,3190,615,Computing,STEM
+computing,2022,International,Not EU,39185,21165,4375,Computing,STEM
+computing,2022,UK,England,113505,84705,24515,Computing,STEM
+computing,2022,UK,Northern Ireland,5565,4830,1025,Computing,STEM
+computing,2022,UK,Scotland,11420,8245,2630,Computing,STEM
+computing,2022,UK,Wales,4185,3375,1030,Computing,STEM
+computing,2023,International,EU (excluding UK),5380,3235,540,Computing,STEM
+computing,2023,International,Not EU,44635,23425,5045,Computing,STEM
+computing,2023,UK,England,123255,91525,25960,Computing,STEM
+computing,2023,UK,Northern Ireland,5470,4845,915,Computing,STEM
+computing,2023,UK,Scotland,11455,8145,2610,Computing,STEM
+computing,2023,UK,Wales,5010,4035,1085,Computing,STEM
+computing,2024,International,EU (excluding UK),5155,3365,560,Computing,STEM
+computing,2024,International,Not EU,42600,24705,4825,Computing,STEM
+computing,2024,UK,England,133725,102730,27820,Computing,STEM
+computing,2024,UK,Northern Ireland,5590,4995,860,Computing,STEM
+computing,2024,UK,Scotland,12730,9500,2925,Computing,STEM
+computing,2024,UK,Wales,4900,4020,1110,Computing,STEM
+computing,2025,International,EU (excluding UK),3975,2670,410,Computing,STEM
+computing,2025,International,Not EU,39690,24645,4585,Computing,STEM
+computing,2025,UK,England,121600,96595,27110,Computing,STEM
+computing,2025,UK,Northern Ireland,5260,4730,980,Computing,STEM
+computing,2025,UK,Scotland,11600,8655,2625,Computing,STEM
+computing,2025,UK,Wales,4110,3365,950,Computing,STEM
+creative_arts,2019,International,EU (excluding UK),23075,13105,4030,Creative arts and design,Arts and humanities
+creative_arts,2019,International,Not EU,24910,12620,3345,Creative arts and design,Arts and humanities
+creative_arts,2019,UK,England,178995,101015,41855,Creative arts and design,Arts and humanities
+creative_arts,2019,UK,Northern Ireland,5705,3365,1065,Creative arts and design,Arts and humanities
+creative_arts,2019,UK,Scotland,13550,4480,2255,Creative arts and design,Arts and humanities
+creative_arts,2019,UK,Wales,8725,4835,2145,Creative arts and design,Arts and humanities
+creative_arts,2020,International,EU (excluding UK),22670,13740,4080,Creative arts and design,Arts and humanities
+creative_arts,2020,International,Not EU,26840,14450,3625,Creative arts and design,Arts and humanities
+creative_arts,2020,UK,England,179210,106945,43265,Creative arts and design,Arts and humanities
+creative_arts,2020,UK,Northern Ireland,5360,3500,1070,Creative arts and design,Arts and humanities
+creative_arts,2020,UK,Scotland,12305,4540,2230,Creative arts and design,Arts and humanities
+creative_arts,2020,UK,Wales,8070,4815,1980,Creative arts and design,Arts and humanities
+creative_arts,2021,International,EU (excluding UK),10785,5865,1480,Creative arts and design,Arts and humanities
+creative_arts,2021,International,Not EU,28660,15810,3615,Creative arts and design,Arts and humanities
+creative_arts,2021,UK,England,188500,119530,41500,Creative arts and design,Arts and humanities
+creative_arts,2021,UK,Northern Ireland,5225,3590,1030,Creative arts and design,Arts and humanities
+creative_arts,2021,UK,Scotland,14635,5515,2335,Creative arts and design,Arts and humanities
+creative_arts,2021,UK,Wales,8555,5470,1935,Creative arts and design,Arts and humanities
+creative_arts,2022,International,EU (excluding UK),8020,4260,1060,Creative arts and design,Arts and humanities
+creative_arts,2022,International,Not EU,35885,17215,4765,Creative arts and design,Arts and humanities
+creative_arts,2022,UK,England,199630,118920,42170,Creative arts and design,Arts and humanities
+creative_arts,2022,UK,Northern Ireland,5525,3505,995,Creative arts and design,Arts and humanities
+creative_arts,2022,UK,Scotland,13790,5345,2220,Creative arts and design,Arts and humanities
+creative_arts,2022,UK,Wales,8695,5125,1935,Creative arts and design,Arts and humanities
+creative_arts,2023,International,EU (excluding UK),7725,4040,1030,Creative arts and design,Arts and humanities
+creative_arts,2023,International,Not EU,36710,17955,4610,Creative arts and design,Arts and humanities
+creative_arts,2023,UK,England,190525,115470,39780,Creative arts and design,Arts and humanities
+creative_arts,2023,UK,Northern Ireland,5220,3380,940,Creative arts and design,Arts and humanities
+creative_arts,2023,UK,Scotland,12925,5390,2315,Creative arts and design,Arts and humanities
+creative_arts,2023,UK,Wales,8680,5280,1965,Creative arts and design,Arts and humanities
+creative_arts,2024,International,EU (excluding UK),7235,4135,1005,Creative arts and design,Arts and humanities
+creative_arts,2024,International,Not EU,36175,19225,4665,Creative arts and design,Arts and humanities
+creative_arts,2024,UK,England,188220,120810,39915,Creative arts and design,Arts and humanities
+creative_arts,2024,UK,Northern Ireland,5000,3435,875,Creative arts and design,Arts and humanities
+creative_arts,2024,UK,Scotland,13580,5815,2550,Creative arts and design,Arts and humanities
+creative_arts,2024,UK,Wales,8880,5680,1935,Creative arts and design,Arts and humanities
+creative_arts,2025,International,EU (excluding UK),6445,3835,930,Creative arts and design,Arts and humanities
+creative_arts,2025,International,Not EU,34935,20395,4985,Creative arts and design,Arts and humanities
+creative_arts,2025,UK,England,182450,121970,38840,Creative arts and design,Arts and humanities
+creative_arts,2025,UK,Northern Ireland,4810,3315,935,Creative arts and design,Arts and humanities
+creative_arts,2025,UK,Scotland,13675,6530,2790,Creative arts and design,Arts and humanities
+creative_arts,2025,UK,Wales,8705,5650,1910,Creative arts and design,Arts and humanities
+education,2019,International,EU (excluding UK),1810,680,215,Education and teaching,Social sciences
+education,2019,International,Not EU,2655,1870,395,Education and teaching,Social sciences
+education,2019,UK,England,43310,30190,11640,Education and teaching,Social sciences
+education,2019,UK,Northern Ireland,2360,1250,340,Education and teaching,Social sciences
+education,2019,UK,Scotland,22900,6000,3435,Education and teaching,Social sciences
+education,2019,UK,Wales,2720,1975,720,Education and teaching,Social sciences
+education,2020,International,EU (excluding UK),1920,810,245,Education and teaching,Social sciences
+education,2020,International,Not EU,4080,3135,660,Education and teaching,Social sciences
+education,2020,UK,England,40980,28435,12160,Education and teaching,Social sciences
+education,2020,UK,Northern Ireland,2235,1290,350,Education and teaching,Social sciences
+education,2020,UK,Scotland,22805,6470,3740,Education and teaching,Social sciences
+education,2020,UK,Wales,2790,2005,790,Education and teaching,Social sciences
+education,2021,International,EU (excluding UK),1255,470,105,Education and teaching,Social sciences
+education,2021,International,Not EU,4915,3515,635,Education and teaching,Social sciences
+education,2021,UK,England,44200,33100,11640,Education and teaching,Social sciences
+education,2021,UK,Northern Ireland,2555,1505,380,Education and teaching,Social sciences
+education,2021,UK,Scotland,28280,6725,3635,Education and teaching,Social sciences
+education,2021,UK,Wales,2970,2375,710,Education and teaching,Social sciences
+education,2022,International,EU (excluding UK),965,405,95,Education and teaching,Social sciences
+education,2022,International,Not EU,6140,4045,750,Education and teaching,Social sciences
+education,2022,UK,England,45495,31770,11105,Education and teaching,Social sciences
+education,2022,UK,Northern Ireland,2230,1340,325,Education and teaching,Social sciences
+education,2022,UK,Scotland,22585,6420,3280,Education and teaching,Social sciences
+education,2022,UK,Wales,5060,3225,1420,Education and teaching,Social sciences
+education,2023,International,EU (excluding UK),740,315,85,Education and teaching,Social sciences
+education,2023,International,Not EU,5780,3740,640,Education and teaching,Social sciences
+education,2023,UK,England,39915,27835,10125,Education and teaching,Social sciences
+education,2023,UK,Northern Ireland,1965,1175,270,Education and teaching,Social sciences
+education,2023,UK,Scotland,17905,5900,2880,Education and teaching,Social sciences
+education,2023,UK,Wales,4570,2830,1250,Education and teaching,Social sciences
+education,2024,International,EU (excluding UK),695,325,75,Education and teaching,Social sciences
+education,2024,International,Not EU,4850,3425,585,Education and teaching,Social sciences
+education,2024,UK,England,37810,27430,9840,Education and teaching,Social sciences
+education,2024,UK,Northern Ireland,1995,1265,270,Education and teaching,Social sciences
+education,2024,UK,Scotland,16290,6575,2975,Education and teaching,Social sciences
+education,2024,UK,Wales,4335,2790,1255,Education and teaching,Social sciences
+education,2025,International,EU (excluding UK),675,365,80,Education and teaching,Social sciences
+education,2025,International,Not EU,4785,3655,540,Education and teaching,Social sciences
+education,2025,UK,England,39850,29380,10385,Education and teaching,Social sciences
+education,2025,UK,Northern Ireland,2120,1440,320,Education and teaching,Social sciences
+education,2025,UK,Scotland,14825,6630,2810,Education and teaching,Social sciences
+education,2025,UK,Wales,4455,2910,1310,Education and teaching,Social sciences
+engineering,2019,International,EU (excluding UK),14095,10480,2140,Engineering,STEM
+engineering,2019,International,Not EU,36400,26525,4905,Engineering,STEM
+engineering,2019,UK,England,93900,74750,19635,Engineering,STEM
+engineering,2019,UK,Northern Ireland,4790,4080,915,Engineering,STEM
+engineering,2019,UK,Scotland,11345,8615,2235,Engineering,STEM
+engineering,2019,UK,Wales,3975,3240,870,Engineering,STEM
+engineering,2020,International,EU (excluding UK),14270,10250,2160,Engineering,STEM
+engineering,2020,International,Not EU,38890,28465,5540,Engineering,STEM
+engineering,2020,UK,England,95605,76475,20460,Engineering,STEM
+engineering,2020,UK,Northern Ireland,4355,3855,920,Engineering,STEM
+engineering,2020,UK,Scotland,11130,8475,2310,Engineering,STEM
+engineering,2020,UK,Wales,4055,3330,930,Engineering,STEM
+engineering,2021,International,EU (excluding UK),8035,5850,900,Engineering,STEM
+engineering,2021,International,Not EU,41280,29205,5460,Engineering,STEM
+engineering,2021,UK,England,102705,80730,21130,Engineering,STEM
+engineering,2021,UK,Northern Ireland,4855,4370,965,Engineering,STEM
+engineering,2021,UK,Scotland,11955,9210,2360,Engineering,STEM
+engineering,2021,UK,Wales,4450,3570,920,Engineering,STEM
+engineering,2022,International,EU (excluding UK),7285,5015,835,Engineering,STEM
+engineering,2022,International,Not EU,45825,29910,5660,Engineering,STEM
+engineering,2022,UK,England,104900,79535,20315,Engineering,STEM
+engineering,2022,UK,Northern Ireland,4525,3935,825,Engineering,STEM
+engineering,2022,UK,Scotland,11740,9180,2240,Engineering,STEM
+engineering,2022,UK,Wales,4615,3610,945,Engineering,STEM
+engineering,2023,International,EU (excluding UK),7200,5065,775,Engineering,STEM
+engineering,2023,International,Not EU,47950,30575,5535,Engineering,STEM
+engineering,2023,UK,England,105080,80605,20075,Engineering,STEM
+engineering,2023,UK,Northern Ireland,4680,4135,825,Engineering,STEM
+engineering,2023,UK,Scotland,11660,9035,2260,Engineering,STEM
+engineering,2023,UK,Wales,4030,3150,850,Engineering,STEM
+engineering,2024,International,EU (excluding UK),7650,5345,780,Engineering,STEM
+engineering,2024,International,Not EU,52160,33690,5710,Engineering,STEM
+engineering,2024,UK,England,114540,89750,22070,Engineering,STEM
+engineering,2024,UK,Northern Ireland,5010,4470,885,Engineering,STEM
+engineering,2024,UK,Scotland,12690,9910,2450,Engineering,STEM
+engineering,2024,UK,Wales,4570,3695,945,Engineering,STEM
+engineering,2025,International,EU (excluding UK),8070,5680,850,Engineering,STEM
+engineering,2025,International,Not EU,62485,40815,6545,Engineering,STEM
+engineering,2025,UK,England,128645,100375,24850,Engineering,STEM
+engineering,2025,UK,Northern Ireland,6230,5475,1045,Engineering,STEM
+engineering,2025,UK,Scotland,13915,10545,2505,Engineering,STEM
+engineering,2025,UK,Wales,5315,4245,1090,Engineering,STEM
+humanities,2019,International,EU (excluding UK),15830,9945,2205,Humanities and languages,Arts and humanities
+humanities,2019,International,Not EU,15800,10775,1995,Humanities and languages,Arts and humanities
+humanities,2019,UK,England,145930,125820,29970,Humanities and languages,Arts and humanities
+humanities,2019,UK,Northern Ireland,4600,4050,765,Humanities and languages,Arts and humanities
+humanities,2019,UK,Scotland,13140,7865,2185,Humanities and languages,Arts and humanities
+humanities,2019,UK,Wales,6245,5585,1400,Humanities and languages,Arts and humanities
+humanities,2020,International,EU (excluding UK),14425,9185,2030,Humanities and languages,Arts and humanities
+humanities,2020,International,Not EU,15785,11065,2055,Humanities and languages,Arts and humanities
+humanities,2020,UK,England,135135,117115,28800,Humanities and languages,Arts and humanities
+humanities,2020,UK,Northern Ireland,4310,3900,795,Humanities and languages,Arts and humanities
+humanities,2020,UK,Scotland,11795,7615,2140,Humanities and languages,Arts and humanities
+humanities,2020,UK,Wales,5655,5005,1265,Humanities and languages,Arts and humanities
+humanities,2021,International,EU (excluding UK),7545,5365,915,Humanities and languages,Arts and humanities
+humanities,2021,International,Not EU,17970,12035,2200,Humanities and languages,Arts and humanities
+humanities,2021,UK,England,132250,113245,27350,Humanities and languages,Arts and humanities
+humanities,2021,UK,Northern Ireland,4060,3565,730,Humanities and languages,Arts and humanities
+humanities,2021,UK,Scotland,12685,7810,2315,Humanities and languages,Arts and humanities
+humanities,2021,UK,Wales,5565,4945,1190,Humanities and languages,Arts and humanities
+humanities,2022,International,EU (excluding UK),6565,4440,775,Humanities and languages,Arts and humanities
+humanities,2022,International,Not EU,18620,11690,2270,Humanities and languages,Arts and humanities
+humanities,2022,UK,England,136655,111235,27000,Humanities and languages,Arts and humanities
+humanities,2022,UK,Northern Ireland,4345,3720,720,Humanities and languages,Arts and humanities
+humanities,2022,UK,Scotland,12855,7910,2185,Humanities and languages,Arts and humanities
+humanities,2022,UK,Wales,5965,5050,1255,Humanities and languages,Arts and humanities
+humanities,2023,International,EU (excluding UK),6450,4395,790,Humanities and languages,Arts and humanities
+humanities,2023,International,Not EU,19275,11805,2265,Humanities and languages,Arts and humanities
+humanities,2023,UK,England,135525,112570,26470,Humanities and languages,Arts and humanities
+humanities,2023,UK,Northern Ireland,4395,3850,690,Humanities and languages,Arts and humanities
+humanities,2023,UK,Scotland,12105,8100,2140,Humanities and languages,Arts and humanities
+humanities,2023,UK,Wales,5825,4990,1245,Humanities and languages,Arts and humanities
+humanities,2024,International,EU (excluding UK),5925,4250,735,Humanities and languages,Arts and humanities
+humanities,2024,International,Not EU,18455,11995,2190,Humanities and languages,Arts and humanities
+humanities,2024,UK,England,131870,113345,26005,Humanities and languages,Arts and humanities
+humanities,2024,UK,Northern Ireland,4295,3900,730,Humanities and languages,Arts and humanities
+humanities,2024,UK,Scotland,12040,8535,2295,Humanities and languages,Arts and humanities
+humanities,2024,UK,Wales,5665,4975,1200,Humanities and languages,Arts and humanities
+humanities,2025,International,EU (excluding UK),5705,4220,705,Humanities and languages,Arts and humanities
+humanities,2025,International,Not EU,18515,12780,2110,Humanities and languages,Arts and humanities
+humanities,2025,UK,England,125340,108910,25495,Humanities and languages,Arts and humanities
+humanities,2025,UK,Northern Ireland,3915,3555,695,Humanities and languages,Arts and humanities
+humanities,2025,UK,Scotland,11510,8420,2110,Humanities and languages,Arts and humanities
+humanities,2025,UK,Wales,5340,4670,1185,Humanities and languages,Arts and humanities
+law,2019,International,EU (excluding UK),9335,6070,1305,Law,Social sciences
+law,2019,International,Not EU,26470,18120,3640,Law,Social sciences
+law,2019,UK,England,86705,70705,18370,Law,Social sciences
+law,2019,UK,Northern Ireland,2955,2695,570,Law,Social sciences
+law,2019,UK,Scotland,8140,5120,1480,Law,Social sciences
+law,2019,UK,Wales,4010,3480,910,Law,Social sciences
+law,2020,International,EU (excluding UK),9125,6060,1370,Law,Social sciences
+law,2020,International,Not EU,26130,18680,3775,Law,Social sciences
+law,2020,UK,England,89065,73675,19285,Law,Social sciences
+law,2020,UK,Northern Ireland,3105,2840,650,Law,Social sciences
+law,2020,UK,Scotland,8275,5260,1640,Law,Social sciences
+law,2020,UK,Wales,4380,3915,1015,Law,Social sciences
+law,2021,International,EU (excluding UK),6065,3950,760,Law,Social sciences
+law,2021,International,Not EU,28700,19650,4045,Law,Social sciences
+law,2021,UK,England,95625,77015,19690,Law,Social sciences
+law,2021,UK,Northern Ireland,3215,2835,655,Law,Social sciences
+law,2021,UK,Scotland,9590,5405,1780,Law,Social sciences
+law,2021,UK,Wales,4990,4250,1045,Law,Social sciences
+law,2022,International,EU (excluding UK),5365,3220,670,Law,Social sciences
+law,2022,International,Not EU,30360,19550,4120,Law,Social sciences
+law,2022,UK,England,102060,75780,19790,Law,Social sciences
+law,2022,UK,Northern Ireland,3305,2760,630,Law,Social sciences
+law,2022,UK,Scotland,9295,5260,1670,Law,Social sciences
+law,2022,UK,Wales,5040,3960,980,Law,Social sciences
+law,2023,International,EU (excluding UK),5285,3240,620,Law,Social sciences
+law,2023,International,Not EU,30665,19315,3975,Law,Social sciences
+law,2023,UK,England,104660,78355,20300,Law,Social sciences
+law,2023,UK,Northern Ireland,3325,2875,605,Law,Social sciences
+law,2023,UK,Scotland,8830,5600,1740,Law,Social sciences
+law,2023,UK,Wales,4920,4025,950,Law,Social sciences
+law,2024,International,EU (excluding UK),5360,3495,625,Law,Social sciences
+law,2024,International,Not EU,31665,21690,4285,Law,Social sciences
+law,2024,UK,England,109390,84085,21555,Law,Social sciences
+law,2024,UK,Northern Ireland,3455,3085,625,Law,Social sciences
+law,2024,UK,Scotland,8650,6075,1765,Law,Social sciences
+law,2024,UK,Wales,4800,4005,975,Law,Social sciences
+law,2025,International,EU (excluding UK),5500,3675,655,Law,Social sciences
+law,2025,International,Not EU,32375,22715,4645,Law,Social sciences
+law,2025,UK,England,118440,94855,23420,Law,Social sciences
+law,2025,UK,Northern Ireland,3555,3215,645,Law,Social sciences
+law,2025,UK,Scotland,9920,7110,1945,Law,Social sciences
+law,2025,UK,Wales,5435,4680,1130,Law,Social sciences
+mathematical_sciences,2019,International,EU (excluding UK),4725,2785,570,Mathematical sciences,STEM
+mathematical_sciences,2019,International,Not EU,13390,8380,1715,Mathematical sciences,STEM
+mathematical_sciences,2019,UK,England,31445,26295,6440,Mathematical sciences,STEM
+mathematical_sciences,2019,UK,Northern Ireland,1140,1045,195,Mathematical sciences,STEM
+mathematical_sciences,2019,UK,Scotland,3090,2200,540,Mathematical sciences,STEM
+mathematical_sciences,2019,UK,Wales,1315,1150,275,Mathematical sciences,STEM
+mathematical_sciences,2020,International,EU (excluding UK),5250,3085,680,Mathematical sciences,STEM
+mathematical_sciences,2020,International,Not EU,16385,10590,2165,Mathematical sciences,STEM
+mathematical_sciences,2020,UK,England,31480,25930,6490,Mathematical sciences,STEM
+mathematical_sciences,2020,UK,Northern Ireland,1050,930,195,Mathematical sciences,STEM
+mathematical_sciences,2020,UK,Scotland,2910,2195,525,Mathematical sciences,STEM
+mathematical_sciences,2020,UK,Wales,1250,1065,260,Mathematical sciences,STEM
+mathematical_sciences,2021,International,EU (excluding UK),3195,1965,290,Mathematical sciences,STEM
+mathematical_sciences,2021,International,Not EU,19420,11070,2125,Mathematical sciences,STEM
+mathematical_sciences,2021,UK,England,32655,26515,6725,Mathematical sciences,STEM
+mathematical_sciences,2021,UK,Northern Ireland,1020,915,190,Mathematical sciences,STEM
+mathematical_sciences,2021,UK,Scotland,2755,2060,540,Mathematical sciences,STEM
+mathematical_sciences,2021,UK,Wales,1325,1120,275,Mathematical sciences,STEM
+mathematical_sciences,2022,International,EU (excluding UK),2720,1495,240,Mathematical sciences,STEM
+mathematical_sciences,2022,International,Not EU,21655,11005,2250,Mathematical sciences,STEM
+mathematical_sciences,2022,UK,England,31625,24415,6325,Mathematical sciences,STEM
+mathematical_sciences,2022,UK,Northern Ireland,1030,885,180,Mathematical sciences,STEM
+mathematical_sciences,2022,UK,Scotland,2615,1970,500,Mathematical sciences,STEM
+mathematical_sciences,2022,UK,Wales,1405,1140,280,Mathematical sciences,STEM
+mathematical_sciences,2023,International,EU (excluding UK),2865,1480,260,Mathematical sciences,STEM
+mathematical_sciences,2023,International,Not EU,20270,10310,1970,Mathematical sciences,STEM
+mathematical_sciences,2023,UK,England,31610,24040,6410,Mathematical sciences,STEM
+mathematical_sciences,2023,UK,Northern Ireland,955,825,155,Mathematical sciences,STEM
+mathematical_sciences,2023,UK,Scotland,3000,2200,570,Mathematical sciences,STEM
+mathematical_sciences,2023,UK,Wales,1375,1055,295,Mathematical sciences,STEM
+mathematical_sciences,2024,International,EU (excluding UK),2645,1370,245,Mathematical sciences,STEM
+mathematical_sciences,2024,International,Not EU,21445,11390,1980,Mathematical sciences,STEM
+mathematical_sciences,2024,UK,England,34520,26865,6755,Mathematical sciences,STEM
+mathematical_sciences,2024,UK,Northern Ireland,935,825,155,Mathematical sciences,STEM
+mathematical_sciences,2024,UK,Scotland,2915,2275,580,Mathematical sciences,STEM
+mathematical_sciences,2024,UK,Wales,1405,1100,285,Mathematical sciences,STEM
+mathematical_sciences,2025,International,EU (excluding UK),2745,1495,270,Mathematical sciences,STEM
+mathematical_sciences,2025,International,Not EU,23040,13555,2230,Mathematical sciences,STEM
+mathematical_sciences,2025,UK,England,36995,28540,7180,Mathematical sciences,STEM
+mathematical_sciences,2025,UK,Northern Ireland,1000,865,155,Mathematical sciences,STEM
+mathematical_sciences,2025,UK,Scotland,3090,2405,615,Mathematical sciences,STEM
+mathematical_sciences,2025,UK,Wales,1290,1035,270,Mathematical sciences,STEM
+medicine,2019,International,EU (excluding UK),5985,720,325,Medicine,Health
+medicine,2019,International,Not EU,12160,1805,910,Medicine,Health
+medicine,2019,UK,England,56180,17180,7385,Medicine,Health
+medicine,2019,UK,Northern Ireland,1945,725,345,Medicine,Health
+medicine,2019,UK,Scotland,4265,1590,780,Medicine,Health
+medicine,2019,UK,Wales,2410,765,365,Medicine,Health
+medicine,2020,International,EU (excluding UK),5975,760,390,Medicine,Health
+medicine,2020,International,Not EU,13145,2025,1035,Medicine,Health
+medicine,2020,UK,England,58275,16885,8075,Medicine,Health
+medicine,2020,UK,Northern Ireland,2075,760,400,Medicine,Health
+medicine,2020,UK,Scotland,4415,1590,795,Medicine,Health
+medicine,2020,UK,Wales,2420,815,420,Medicine,Health
+medicine,2021,International,EU (excluding UK),5135,395,200,Medicine,Health
+medicine,2021,International,Not EU,15040,1650,1015,Medicine,Health
+medicine,2021,UK,England,73185,15365,8575,Medicine,Health
+medicine,2021,UK,Northern Ireland,2375,580,370,Medicine,Health
+medicine,2021,UK,Scotland,5625,1820,900,Medicine,Health
+medicine,2021,UK,Wales,3565,830,480,Medicine,Health
+medicine,2022,International,EU (excluding UK),4115,310,160,Medicine,Health
+medicine,2022,International,Not EU,16425,1525,960,Medicine,Health
+medicine,2022,UK,England,76685,11815,7470,Medicine,Health
+medicine,2022,UK,Northern Ireland,2855,525,350,Medicine,Health
+medicine,2022,UK,Scotland,6030,2130,1030,Medicine,Health
+medicine,2022,UK,Wales,3800,600,455,Medicine,Health
+medicine,2023,International,EU (excluding UK),3380,285,145,Medicine,Health
+medicine,2023,International,Not EU,16720,1665,1075,Medicine,Health
+medicine,2023,UK,England,69555,14210,7925,Medicine,Health
+medicine,2023,UK,Northern Ireland,2305,525,335,Medicine,Health
+medicine,2023,UK,Scotland,4920,2295,985,Medicine,Health
+medicine,2023,UK,Wales,3055,690,460,Medicine,Health
+medicine,2024,International,EU (excluding UK),3175,430,165,Medicine,Health
+medicine,2024,International,Not EU,15870,2350,1215,Medicine,Health
+medicine,2024,UK,England,61525,17220,8320,Medicine,Health
+medicine,2024,UK,Northern Ireland,1955,600,440,Medicine,Health
+medicine,2024,UK,Scotland,4555,2570,1020,Medicine,Health
+medicine,2024,UK,Wales,2625,855,460,Medicine,Health
+medicine,2025,International,EU (excluding UK),2920,510,195,Medicine,Health
+medicine,2025,International,Not EU,14910,2970,1335,Medicine,Health
+medicine,2025,UK,England,59355,20590,8560,Medicine,Health
+medicine,2025,UK,Northern Ireland,1805,710,350,Medicine,Health
+medicine,2025,UK,Scotland,5215,2690,1080,Medicine,Health
+medicine,2025,UK,Wales,2350,865,425,Medicine,Health
+nursing_midwifery,2019,International,EU (excluding UK),4405,1145,405,Nursing and midwifery,Health
+nursing_midwifery,2019,International,Not EU,3065,660,230,Nursing and midwifery,Health
+nursing_midwifery,2019,UK,England,120330,44865,22650,Nursing and midwifery,Health
+nursing_midwifery,2019,UK,Northern Ireland,8960,2525,1120,Nursing and midwifery,Health
+nursing_midwifery,2019,UK,Scotland,17865,6795,3635,Nursing and midwifery,Health
+nursing_midwifery,2019,UK,Wales,9135,3290,1780,Nursing and midwifery,Health
+nursing_midwifery,2020,International,EU (excluding UK),4575,1305,475,Nursing and midwifery,Health
+nursing_midwifery,2020,International,Not EU,4480,1035,380,Nursing and midwifery,Health
+nursing_midwifery,2020,UK,England,136545,55925,28670,Nursing and midwifery,Health
+nursing_midwifery,2020,UK,Northern Ireland,8440,3110,1345,Nursing and midwifery,Health
+nursing_midwifery,2020,UK,Scotland,19375,7370,4310,Nursing and midwifery,Health
+nursing_midwifery,2020,UK,Wales,9595,3520,1985,Nursing and midwifery,Health
+nursing_midwifery,2021,International,EU (excluding UK),4790,1205,370,Nursing and midwifery,Health
+nursing_midwifery,2021,International,Not EU,7500,1250,390,Nursing and midwifery,Health
+nursing_midwifery,2021,UK,England,169655,65710,28890,Nursing and midwifery,Health
+nursing_midwifery,2021,UK,Northern Ireland,10220,3225,1305,Nursing and midwifery,Health
+nursing_midwifery,2021,UK,Scotland,23025,8200,4285,Nursing and midwifery,Health
+nursing_midwifery,2021,UK,Wales,11115,3895,2040,Nursing and midwifery,Health
+nursing_midwifery,2022,International,EU (excluding UK),3725,820,255,Nursing and midwifery,Health
+nursing_midwifery,2022,International,Not EU,12215,1750,605,Nursing and midwifery,Health
+nursing_midwifery,2022,UK,England,160310,56535,25990,Nursing and midwifery,Health
+nursing_midwifery,2022,UK,Northern Ireland,8985,2920,1190,Nursing and midwifery,Health
+nursing_midwifery,2022,UK,Scotland,20450,7810,4090,Nursing and midwifery,Health
+nursing_midwifery,2022,UK,Wales,9425,3365,1585,Nursing and midwifery,Health
+nursing_midwifery,2023,International,EU (excluding UK),2920,950,260,Nursing and midwifery,Health
+nursing_midwifery,2023,International,Not EU,11645,1890,670,Nursing and midwifery,Health
+nursing_midwifery,2023,UK,England,132415,50715,23785,Nursing and midwifery,Health
+nursing_midwifery,2023,UK,Northern Ireland,7030,2475,1005,Nursing and midwifery,Health
+nursing_midwifery,2023,UK,Scotland,15785,7360,3655,Nursing and midwifery,Health
+nursing_midwifery,2023,UK,Wales,6900,2695,1295,Nursing and midwifery,Health
+nursing_midwifery,2024,International,EU (excluding UK),2115,765,160,Nursing and midwifery,Health
+nursing_midwifery,2024,International,Not EU,11195,2500,865,Nursing and midwifery,Health
+nursing_midwifery,2024,UK,England,121120,54110,23905,Nursing and midwifery,Health
+nursing_midwifery,2024,UK,Northern Ireland,6525,2900,965,Nursing and midwifery,Health
+nursing_midwifery,2024,UK,Scotland,15340,7955,3760,Nursing and midwifery,Health
+nursing_midwifery,2024,UK,Wales,6455,2645,1310,Nursing and midwifery,Health
+nursing_midwifery,2025,International,EU (excluding UK),2290,750,200,Nursing and midwifery,Health
+nursing_midwifery,2025,International,Not EU,13625,2820,920,Nursing and midwifery,Health
+nursing_midwifery,2025,UK,England,119080,56750,23895,Nursing and midwifery,Health
+nursing_midwifery,2025,UK,Northern Ireland,6485,3255,990,Nursing and midwifery,Health
+nursing_midwifery,2025,UK,Scotland,15300,8075,3610,Nursing and midwifery,Health
+nursing_midwifery,2025,UK,Wales,6540,2835,1275,Nursing and midwifery,Health
+physical_sciences,2019,International,EU (excluding UK),6630,4335,875,Physical sciences,STEM
+physical_sciences,2019,International,Not EU,10325,7625,1320,Physical sciences,STEM
+physical_sciences,2019,UK,England,44390,37490,8605,Physical sciences,STEM
+physical_sciences,2019,UK,Northern Ireland,975,855,190,Physical sciences,STEM
+physical_sciences,2019,UK,Scotland,4725,3755,925,Physical sciences,STEM
+physical_sciences,2019,UK,Wales,2065,1730,415,Physical sciences,STEM
+physical_sciences,2020,International,EU (excluding UK),6235,3985,840,Physical sciences,STEM
+physical_sciences,2020,International,Not EU,11320,8270,1390,Physical sciences,STEM
+physical_sciences,2020,UK,England,44465,37180,8635,Physical sciences,STEM
+physical_sciences,2020,UK,Northern Ireland,1080,935,200,Physical sciences,STEM
+physical_sciences,2020,UK,Scotland,4830,3880,945,Physical sciences,STEM
+physical_sciences,2020,UK,Wales,1735,1455,340,Physical sciences,STEM
+physical_sciences,2021,International,EU (excluding UK),3455,2390,320,Physical sciences,STEM
+physical_sciences,2021,International,Not EU,13210,8985,1485,Physical sciences,STEM
+physical_sciences,2021,UK,England,43125,36130,8380,Physical sciences,STEM
+physical_sciences,2021,UK,Northern Ireland,1065,940,190,Physical sciences,STEM
+physical_sciences,2021,UK,Scotland,4750,3705,940,Physical sciences,STEM
+physical_sciences,2021,UK,Wales,1870,1605,380,Physical sciences,STEM
+physical_sciences,2022,International,EU (excluding UK),2890,1890,275,Physical sciences,STEM
+physical_sciences,2022,International,Not EU,13520,8640,1570,Physical sciences,STEM
+physical_sciences,2022,UK,England,42140,33670,8125,Physical sciences,STEM
+physical_sciences,2022,UK,Northern Ireland,1090,925,175,Physical sciences,STEM
+physical_sciences,2022,UK,Scotland,4650,3680,860,Physical sciences,STEM
+physical_sciences,2022,UK,Wales,1895,1505,375,Physical sciences,STEM
+physical_sciences,2023,International,EU (excluding UK),2650,1660,250,Physical sciences,STEM
+physical_sciences,2023,International,Not EU,15050,9120,1595,Physical sciences,STEM
+physical_sciences,2023,UK,England,41470,34150,7975,Physical sciences,STEM
+physical_sciences,2023,UK,Northern Ireland,1170,1015,220,Physical sciences,STEM
+physical_sciences,2023,UK,Scotland,4680,3840,915,Physical sciences,STEM
+physical_sciences,2023,UK,Wales,1645,1370,340,Physical sciences,STEM
+physical_sciences,2024,International,EU (excluding UK),2650,1790,255,Physical sciences,STEM
+physical_sciences,2024,International,Not EU,15715,9995,1620,Physical sciences,STEM
+physical_sciences,2024,UK,England,44770,37780,8455,Physical sciences,STEM
+physical_sciences,2024,UK,Northern Ireland,1305,1140,235,Physical sciences,STEM
+physical_sciences,2024,UK,Scotland,4890,3885,975,Physical sciences,STEM
+physical_sciences,2024,UK,Wales,1915,1630,390,Physical sciences,STEM
+physical_sciences,2025,International,EU (excluding UK),2650,1795,250,Physical sciences,STEM
+physical_sciences,2025,International,Not EU,16830,11210,1770,Physical sciences,STEM
+physical_sciences,2025,UK,England,45280,38410,8555,Physical sciences,STEM
+physical_sciences,2025,UK,Northern Ireland,1155,1025,200,Physical sciences,STEM
+physical_sciences,2025,UK,Scotland,4345,3605,890,Physical sciences,STEM
+physical_sciences,2025,UK,Wales,1800,1535,345,Physical sciences,STEM
+psychology,2019,International,EU (excluding UK),10820,7650,1540,Psychology,Social sciences
+psychology,2019,International,Not EU,12465,9290,1480,Psychology,Social sciences
+psychology,2019,UK,England,99030,85965,20320,Psychology,Social sciences
+psychology,2019,UK,Northern Ireland,2885,2595,515,Psychology,Social sciences
+psychology,2019,UK,Scotland,8325,5215,1400,Psychology,Social sciences
+psychology,2019,UK,Wales,4540,4065,1070,Psychology,Social sciences
+psychology,2020,International,EU (excluding UK),11915,8445,1755,Psychology,Social sciences
+psychology,2020,International,Not EU,14755,10855,1835,Psychology,Social sciences
+psychology,2020,UK,England,101085,87565,21625,Psychology,Social sciences
+psychology,2020,UK,Northern Ireland,2750,2460,570,Psychology,Social sciences
+psychology,2020,UK,Scotland,8325,5410,1565,Psychology,Social sciences
+psychology,2020,UK,Wales,4660,4105,1120,Psychology,Social sciences
+psychology,2021,International,EU (excluding UK),5440,4005,700,Psychology,Social sciences
+psychology,2021,International,Not EU,17705,11575,1825,Psychology,Social sciences
+psychology,2021,UK,England,105560,90235,21680,Psychology,Social sciences
+psychology,2021,UK,Northern Ireland,2810,2475,580,Psychology,Social sciences
+psychology,2021,UK,Scotland,9635,5900,1655,Psychology,Social sciences
+psychology,2021,UK,Wales,5220,4520,1185,Psychology,Social sciences
+psychology,2022,International,EU (excluding UK),4785,3205,535,Psychology,Social sciences
+psychology,2022,International,Not EU,19105,11495,1970,Psychology,Social sciences
+psychology,2022,UK,England,113675,90775,21975,Psychology,Social sciences
+psychology,2022,UK,Northern Ireland,2680,2210,470,Psychology,Social sciences
+psychology,2022,UK,Scotland,9195,5985,1615,Psychology,Social sciences
+psychology,2022,UK,Wales,5455,4415,1075,Psychology,Social sciences
+psychology,2023,International,EU (excluding UK),4440,3025,475,Psychology,Social sciences
+psychology,2023,International,Not EU,19820,11925,1940,Psychology,Social sciences
+psychology,2023,UK,England,110550,90380,21220,Psychology,Social sciences
+psychology,2023,UK,Northern Ireland,2560,2100,455,Psychology,Social sciences
+psychology,2023,UK,Scotland,8770,6205,1700,Psychology,Social sciences
+psychology,2023,UK,Wales,4835,4050,990,Psychology,Social sciences
+psychology,2024,International,EU (excluding UK),4345,3135,505,Psychology,Social sciences
+psychology,2024,International,Not EU,17290,11140,1760,Psychology,Social sciences
+psychology,2024,UK,England,104040,87425,20485,Psychology,Social sciences
+psychology,2024,UK,Northern Ireland,2405,2065,445,Psychology,Social sciences
+psychology,2024,UK,Scotland,8835,6785,1910,Psychology,Social sciences
+psychology,2024,UK,Wales,4455,3845,925,Psychology,Social sciences
+psychology,2025,International,EU (excluding UK),3895,2925,440,Psychology,Social sciences
+psychology,2025,International,Not EU,17390,11975,1745,Psychology,Social sciences
+psychology,2025,UK,England,103200,88790,21320,Psychology,Social sciences
+psychology,2025,UK,Northern Ireland,2225,1930,415,Psychology,Social sciences
+psychology,2025,UK,Scotland,8955,7070,1770,Psychology,Social sciences
+psychology,2025,UK,Wales,4540,3905,920,Psychology,Social sciences
+social_sciences,2019,International,EU (excluding UK),26980,16950,3285,Social sciences,Social sciences
+social_sciences,2019,International,Not EU,43130,28540,5050,Social sciences,Social sciences
+social_sciences,2019,UK,England,211955,171715,48740,Social sciences,Social sciences
+social_sciences,2019,UK,Northern Ireland,10785,7850,1725,Social sciences,Social sciences
+social_sciences,2019,UK,Scotland,17450,10380,3425,Social sciences,Social sciences
+social_sciences,2019,UK,Wales,9610,8075,2730,Social sciences,Social sciences
+social_sciences,2020,International,EU (excluding UK),25870,16595,3410,Social sciences,Social sciences
+social_sciences,2020,International,Not EU,48525,33160,6030,Social sciences,Social sciences
+social_sciences,2020,UK,England,212265,173060,48370,Social sciences,Social sciences
+social_sciences,2020,UK,Northern Ireland,11015,7850,1815,Social sciences,Social sciences
+social_sciences,2020,UK,Scotland,16450,10480,3740,Social sciences,Social sciences
+social_sciences,2020,UK,Wales,9355,7955,2560,Social sciences,Social sciences
+social_sciences,2021,International,EU (excluding UK),16645,10655,1600,Social sciences,Social sciences
+social_sciences,2021,International,Not EU,58820,34255,5980,Social sciences,Social sciences
+social_sciences,2021,UK,England,229390,183480,48055,Social sciences,Social sciences
+social_sciences,2021,UK,Northern Ireland,11655,8050,1925,Social sciences,Social sciences
+social_sciences,2021,UK,Scotland,18400,10910,3780,Social sciences,Social sciences
+social_sciences,2021,UK,Wales,10225,8400,2550,Social sciences,Social sciences
+social_sciences,2022,International,EU (excluding UK),13780,8240,1370,Social sciences,Social sciences
+social_sciences,2022,International,Not EU,61890,31550,5965,Social sciences,Social sciences
+social_sciences,2022,UK,England,225130,170565,44530,Social sciences,Social sciences
+social_sciences,2022,UK,Northern Ireland,10560,7440,1675,Social sciences,Social sciences
+social_sciences,2022,UK,Scotland,16385,10420,3415,Social sciences,Social sciences
+social_sciences,2022,UK,Wales,9770,7795,2295,Social sciences,Social sciences
+social_sciences,2023,International,EU (excluding UK),13295,7775,1275,Social sciences,Social sciences
+social_sciences,2023,International,Not EU,62895,32335,6195,Social sciences,Social sciences
+social_sciences,2023,UK,England,220380,170840,42490,Social sciences,Social sciences
+social_sciences,2023,UK,Northern Ireland,10510,7895,1730,Social sciences,Social sciences
+social_sciences,2023,UK,Scotland,15150,10510,3195,Social sciences,Social sciences
+social_sciences,2023,UK,Wales,9445,7715,2135,Social sciences,Social sciences
+social_sciences,2024,International,EU (excluding UK),13055,8025,1260,Social sciences,Social sciences
+social_sciences,2024,International,Not EU,62230,35010,6010,Social sciences,Social sciences
+social_sciences,2024,UK,England,209990,165735,41935,Social sciences,Social sciences
+social_sciences,2024,UK,Northern Ireland,9515,7545,1640,Social sciences,Social sciences
+social_sciences,2024,UK,Scotland,15150,11165,3320,Social sciences,Social sciences
+social_sciences,2024,UK,Wales,8675,7195,1960,Social sciences,Social sciences
+social_sciences,2025,International,EU (excluding UK),12585,8300,1255,Social sciences,Social sciences
+social_sciences,2025,International,Not EU,62920,39800,6765,Social sciences,Social sciences
+social_sciences,2025,UK,England,211390,169440,43335,Social sciences,Social sciences
+social_sciences,2025,UK,Northern Ireland,9820,7570,1690,Social sciences,Social sciences
+social_sciences,2025,UK,Scotland,15070,11105,3345,Social sciences,Social sciences
+social_sciences,2025,UK,Wales,8435,7035,1875,Social sciences,Social sciences

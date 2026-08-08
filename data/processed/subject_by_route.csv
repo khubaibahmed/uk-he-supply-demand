@@ -1,0 +1,673 @@
+group_key,year,route_bucket,acceptances,group_label,family
+allied_health,2019,Adjustment,40,Health and care (allied),Health
+allied_health,2019,Clearing,9695,Health and care (allied),Health
+allied_health,2019,Extra,835,Health and care (allied),Health
+allied_health,2019,Firm choice,42635,Health and care (allied),Health
+allied_health,2019,Insurance choice,2620,Health and care (allied),Health
+allied_health,2019,Other main scheme,4460,Health and care (allied),Health
+allied_health,2019,Record of Prior Acceptance,2800,Health and care (allied),Health
+allied_health,2020,Adjustment,20,Health and care (allied),Health
+allied_health,2020,Clearing,11700,Health and care (allied),Health
+allied_health,2020,Extra,900,Health and care (allied),Health
+allied_health,2020,Firm choice,49375,Health and care (allied),Health
+allied_health,2020,Insurance choice,2540,Health and care (allied),Health
+allied_health,2020,Other main scheme,6145,Health and care (allied),Health
+allied_health,2020,Record of Prior Acceptance,3055,Health and care (allied),Health
+allied_health,2021,Adjustment,35,Health and care (allied),Health
+allied_health,2021,Clearing,8375,Health and care (allied),Health
+allied_health,2021,Extra,1240,Health and care (allied),Health
+allied_health,2021,Firm choice,56195,Health and care (allied),Health
+allied_health,2021,Insurance choice,2690,Health and care (allied),Health
+allied_health,2021,Other main scheme,4335,Health and care (allied),Health
+allied_health,2021,Record of Prior Acceptance,2570,Health and care (allied),Health
+allied_health,2022,Clearing,9985,Health and care (allied),Health
+allied_health,2022,Extra,1400,Health and care (allied),Health
+allied_health,2022,Firm choice,49960,Health and care (allied),Health
+allied_health,2022,Insurance choice,2490,Health and care (allied),Health
+allied_health,2022,Other main scheme,4790,Health and care (allied),Health
+allied_health,2022,Record of Prior Acceptance,3025,Health and care (allied),Health
+allied_health,2023,Clearing,11415,Health and care (allied),Health
+allied_health,2023,Extra,1195,Health and care (allied),Health
+allied_health,2023,Firm choice,45665,Health and care (allied),Health
+allied_health,2023,Insurance choice,2650,Health and care (allied),Health
+allied_health,2023,Other main scheme,4400,Health and care (allied),Health
+allied_health,2023,Record of Prior Acceptance,5915,Health and care (allied),Health
+allied_health,2024,Clearing,11705,Health and care (allied),Health
+allied_health,2024,Extra,980,Health and care (allied),Health
+allied_health,2024,Firm choice,45465,Health and care (allied),Health
+allied_health,2024,Insurance choice,2715,Health and care (allied),Health
+allied_health,2024,Other main scheme,4965,Health and care (allied),Health
+allied_health,2024,Record of Prior Acceptance,7030,Health and care (allied),Health
+allied_health,2025,Clearing,12220,Health and care (allied),Health
+allied_health,2025,Extra,945,Health and care (allied),Health
+allied_health,2025,Firm choice,45880,Health and care (allied),Health
+allied_health,2025,Insurance choice,3085,Health and care (allied),Health
+allied_health,2025,Other main scheme,6200,Health and care (allied),Health
+allied_health,2025,Record of Prior Acceptance,7655,Health and care (allied),Health
+biological_sciences,2019,Adjustment,30,Biological and sport sciences,STEM
+biological_sciences,2019,Clearing,4830,Biological and sport sciences,STEM
+biological_sciences,2019,Extra,315,Biological and sport sciences,STEM
+biological_sciences,2019,Firm choice,22120,Biological and sport sciences,STEM
+biological_sciences,2019,Insurance choice,1900,Biological and sport sciences,STEM
+biological_sciences,2019,Other main scheme,2390,Biological and sport sciences,STEM
+biological_sciences,2019,Record of Prior Acceptance,1770,Biological and sport sciences,STEM
+biological_sciences,2020,Adjustment,15,Biological and sport sciences,STEM
+biological_sciences,2020,Clearing,5045,Biological and sport sciences,STEM
+biological_sciences,2020,Extra,290,Biological and sport sciences,STEM
+biological_sciences,2020,Firm choice,23565,Biological and sport sciences,STEM
+biological_sciences,2020,Insurance choice,1590,Biological and sport sciences,STEM
+biological_sciences,2020,Other main scheme,2095,Biological and sport sciences,STEM
+biological_sciences,2020,Record of Prior Acceptance,1745,Biological and sport sciences,STEM
+biological_sciences,2021,Adjustment,25,Biological and sport sciences,STEM
+biological_sciences,2021,Clearing,3580,Biological and sport sciences,STEM
+biological_sciences,2021,Extra,350,Biological and sport sciences,STEM
+biological_sciences,2021,Firm choice,25365,Biological and sport sciences,STEM
+biological_sciences,2021,Insurance choice,1575,Biological and sport sciences,STEM
+biological_sciences,2021,Other main scheme,1970,Biological and sport sciences,STEM
+biological_sciences,2021,Record of Prior Acceptance,1595,Biological and sport sciences,STEM
+biological_sciences,2022,Clearing,4210,Biological and sport sciences,STEM
+biological_sciences,2022,Extra,460,Biological and sport sciences,STEM
+biological_sciences,2022,Firm choice,23370,Biological and sport sciences,STEM
+biological_sciences,2022,Insurance choice,1775,Biological and sport sciences,STEM
+biological_sciences,2022,Other main scheme,2385,Biological and sport sciences,STEM
+biological_sciences,2022,Record of Prior Acceptance,1410,Biological and sport sciences,STEM
+biological_sciences,2023,Clearing,4425,Biological and sport sciences,STEM
+biological_sciences,2023,Extra,390,Biological and sport sciences,STEM
+biological_sciences,2023,Firm choice,21590,Biological and sport sciences,STEM
+biological_sciences,2023,Insurance choice,1955,Biological and sport sciences,STEM
+biological_sciences,2023,Other main scheme,2175,Biological and sport sciences,STEM
+biological_sciences,2023,Record of Prior Acceptance,1620,Biological and sport sciences,STEM
+biological_sciences,2024,Clearing,4225,Biological and sport sciences,STEM
+biological_sciences,2024,Extra,295,Biological and sport sciences,STEM
+biological_sciences,2024,Firm choice,21850,Biological and sport sciences,STEM
+biological_sciences,2024,Insurance choice,1705,Biological and sport sciences,STEM
+biological_sciences,2024,Other main scheme,2140,Biological and sport sciences,STEM
+biological_sciences,2024,Record of Prior Acceptance,1555,Biological and sport sciences,STEM
+biological_sciences,2025,Clearing,4225,Biological and sport sciences,STEM
+biological_sciences,2025,Extra,280,Biological and sport sciences,STEM
+biological_sciences,2025,Firm choice,21655,Biological and sport sciences,STEM
+biological_sciences,2025,Insurance choice,1780,Biological and sport sciences,STEM
+biological_sciences,2025,Other main scheme,2220,Biological and sport sciences,STEM
+biological_sciences,2025,Record of Prior Acceptance,1620,Biological and sport sciences,STEM
+business,2019,Adjustment,55,Business and management,Social sciences
+business,2019,Clearing,11185,Business and management,Social sciences
+business,2019,Extra,560,Business and management,Social sciences
+business,2019,Firm choice,41265,Business and management,Social sciences
+business,2019,Insurance choice,4360,Business and management,Social sciences
+business,2019,Other main scheme,5080,Business and management,Social sciences
+business,2019,Record of Prior Acceptance,12805,Business and management,Social sciences
+business,2020,Adjustment,35,Business and management,Social sciences
+business,2020,Clearing,12550,Business and management,Social sciences
+business,2020,Extra,525,Business and management,Social sciences
+business,2020,Firm choice,44925,Business and management,Social sciences
+business,2020,Insurance choice,3740,Business and management,Social sciences
+business,2020,Other main scheme,5030,Business and management,Social sciences
+business,2020,Record of Prior Acceptance,12625,Business and management,Social sciences
+business,2021,Adjustment,70,Business and management,Social sciences
+business,2021,Clearing,8450,Business and management,Social sciences
+business,2021,Extra,580,Business and management,Social sciences
+business,2021,Firm choice,46675,Business and management,Social sciences
+business,2021,Insurance choice,3745,Business and management,Social sciences
+business,2021,Other main scheme,4275,Business and management,Social sciences
+business,2021,Record of Prior Acceptance,19855,Business and management,Social sciences
+business,2022,Clearing,10425,Business and management,Social sciences
+business,2022,Extra,690,Business and management,Social sciences
+business,2022,Firm choice,41450,Business and management,Social sciences
+business,2022,Insurance choice,4635,Business and management,Social sciences
+business,2022,Other main scheme,4965,Business and management,Social sciences
+business,2022,Record of Prior Acceptance,28295,Business and management,Social sciences
+business,2023,Clearing,11830,Business and management,Social sciences
+business,2023,Extra,540,Business and management,Social sciences
+business,2023,Firm choice,41170,Business and management,Social sciences
+business,2023,Insurance choice,4620,Business and management,Social sciences
+business,2023,Other main scheme,4595,Business and management,Social sciences
+business,2023,Record of Prior Acceptance,27445,Business and management,Social sciences
+business,2024,Clearing,11910,Business and management,Social sciences
+business,2024,Extra,485,Business and management,Social sciences
+business,2024,Firm choice,40475,Business and management,Social sciences
+business,2024,Insurance choice,4285,Business and management,Social sciences
+business,2024,Other main scheme,4515,Business and management,Social sciences
+business,2024,Record of Prior Acceptance,30720,Business and management,Social sciences
+business,2025,Clearing,12060,Business and management,Social sciences
+business,2025,Extra,515,Business and management,Social sciences
+business,2025,Firm choice,41980,Business and management,Social sciences
+business,2025,Insurance choice,4475,Business and management,Social sciences
+business,2025,Other main scheme,4650,Business and management,Social sciences
+business,2025,Record of Prior Acceptance,28955,Business and management,Social sciences
+computing,2019,Adjustment,45,Computing,STEM
+computing,2019,Clearing,3920,Computing,STEM
+computing,2019,Extra,235,Computing,STEM
+computing,2019,Firm choice,20060,Computing,STEM
+computing,2019,Insurance choice,1900,Computing,STEM
+computing,2019,Other main scheme,2085,Computing,STEM
+computing,2019,Record of Prior Acceptance,2465,Computing,STEM
+computing,2020,Adjustment,15,Computing,STEM
+computing,2020,Clearing,4875,Computing,STEM
+computing,2020,Extra,185,Computing,STEM
+computing,2020,Firm choice,20995,Computing,STEM
+computing,2020,Insurance choice,1580,Computing,STEM
+computing,2020,Other main scheme,2070,Computing,STEM
+computing,2020,Record of Prior Acceptance,2980,Computing,STEM
+computing,2021,Adjustment,40,Computing,STEM
+computing,2021,Clearing,3600,Computing,STEM
+computing,2021,Extra,220,Computing,STEM
+computing,2021,Firm choice,20900,Computing,STEM
+computing,2021,Insurance choice,1575,Computing,STEM
+computing,2021,Other main scheme,2030,Computing,STEM
+computing,2021,Record of Prior Acceptance,2555,Computing,STEM
+computing,2022,Clearing,4705,Computing,STEM
+computing,2022,Extra,325,Computing,STEM
+computing,2022,Firm choice,21395,Computing,STEM
+computing,2022,Insurance choice,2050,Computing,STEM
+computing,2022,Other main scheme,2670,Computing,STEM
+computing,2022,Record of Prior Acceptance,3040,Computing,STEM
+computing,2023,Clearing,5790,Computing,STEM
+computing,2023,Extra,315,Computing,STEM
+computing,2023,Firm choice,21605,Computing,STEM
+computing,2023,Insurance choice,2365,Computing,STEM
+computing,2023,Other main scheme,2585,Computing,STEM
+computing,2023,Record of Prior Acceptance,3495,Computing,STEM
+computing,2024,Clearing,6105,Computing,STEM
+computing,2024,Extra,265,Computing,STEM
+computing,2024,Firm choice,23045,Computing,STEM
+computing,2024,Insurance choice,2370,Computing,STEM
+computing,2024,Other main scheme,2565,Computing,STEM
+computing,2024,Record of Prior Acceptance,3745,Computing,STEM
+computing,2025,Clearing,5675,Computing,STEM
+computing,2025,Extra,235,Computing,STEM
+computing,2025,Firm choice,21605,Computing,STEM
+computing,2025,Insurance choice,1940,Computing,STEM
+computing,2025,Other main scheme,2450,Computing,STEM
+computing,2025,Record of Prior Acceptance,4755,Computing,STEM
+creative_arts,2019,Adjustment,15,Creative arts and design,Arts and humanities
+creative_arts,2019,Clearing,4120,Creative arts and design,Arts and humanities
+creative_arts,2019,Extra,455,Creative arts and design,Arts and humanities
+creative_arts,2019,Firm choice,42250,Creative arts and design,Arts and humanities
+creative_arts,2019,Insurance choice,875,Creative arts and design,Arts and humanities
+creative_arts,2019,Other main scheme,2770,Creative arts and design,Arts and humanities
+creative_arts,2019,Record of Prior Acceptance,4200,Creative arts and design,Arts and humanities
+creative_arts,2020,Adjustment,10,Creative arts and design,Arts and humanities
+creative_arts,2020,Clearing,4745,Creative arts and design,Arts and humanities
+creative_arts,2020,Extra,430,Creative arts and design,Arts and humanities
+creative_arts,2020,Firm choice,43350,Creative arts and design,Arts and humanities
+creative_arts,2020,Insurance choice,575,Creative arts and design,Arts and humanities
+creative_arts,2020,Other main scheme,2810,Creative arts and design,Arts and humanities
+creative_arts,2020,Record of Prior Acceptance,4330,Creative arts and design,Arts and humanities
+creative_arts,2021,Adjustment,5,Creative arts and design,Arts and humanities
+creative_arts,2021,Clearing,3900,Creative arts and design,Arts and humanities
+creative_arts,2021,Extra,520,Creative arts and design,Arts and humanities
+creative_arts,2021,Firm choice,40200,Creative arts and design,Arts and humanities
+creative_arts,2021,Insurance choice,680,Creative arts and design,Arts and humanities
+creative_arts,2021,Other main scheme,2535,Creative arts and design,Arts and humanities
+creative_arts,2021,Record of Prior Acceptance,4050,Creative arts and design,Arts and humanities
+creative_arts,2022,Clearing,3900,Creative arts and design,Arts and humanities
+creative_arts,2022,Extra,585,Creative arts and design,Arts and humanities
+creative_arts,2022,Firm choice,41100,Creative arts and design,Arts and humanities
+creative_arts,2022,Insurance choice,795,Creative arts and design,Arts and humanities
+creative_arts,2022,Other main scheme,2710,Creative arts and design,Arts and humanities
+creative_arts,2022,Record of Prior Acceptance,4055,Creative arts and design,Arts and humanities
+creative_arts,2023,Clearing,3935,Creative arts and design,Arts and humanities
+creative_arts,2023,Extra,570,Creative arts and design,Arts and humanities
+creative_arts,2023,Firm choice,39535,Creative arts and design,Arts and humanities
+creative_arts,2023,Insurance choice,855,Creative arts and design,Arts and humanities
+creative_arts,2023,Other main scheme,2085,Creative arts and design,Arts and humanities
+creative_arts,2023,Record of Prior Acceptance,3660,Creative arts and design,Arts and humanities
+creative_arts,2024,Clearing,3750,Creative arts and design,Arts and humanities
+creative_arts,2024,Extra,520,Creative arts and design,Arts and humanities
+creative_arts,2024,Firm choice,40140,Creative arts and design,Arts and humanities
+creative_arts,2024,Insurance choice,700,Creative arts and design,Arts and humanities
+creative_arts,2024,Other main scheme,1845,Creative arts and design,Arts and humanities
+creative_arts,2024,Record of Prior Acceptance,3990,Creative arts and design,Arts and humanities
+creative_arts,2025,Clearing,3665,Creative arts and design,Arts and humanities
+creative_arts,2025,Extra,505,Creative arts and design,Arts and humanities
+creative_arts,2025,Firm choice,39530,Creative arts and design,Arts and humanities
+creative_arts,2025,Insurance choice,845,Creative arts and design,Arts and humanities
+creative_arts,2025,Other main scheme,1980,Creative arts and design,Arts and humanities
+creative_arts,2025,Record of Prior Acceptance,3865,Creative arts and design,Arts and humanities
+education,2019,Clearing,1795,Education and teaching,Social sciences
+education,2019,Extra,155,Education and teaching,Social sciences
+education,2019,Firm choice,12005,Education and teaching,Social sciences
+education,2019,Insurance choice,410,Education and teaching,Social sciences
+education,2019,Other main scheme,1160,Education and teaching,Social sciences
+education,2019,Record of Prior Acceptance,1215,Education and teaching,Social sciences
+education,2020,Clearing,2125,Education and teaching,Social sciences
+education,2020,Extra,145,Education and teaching,Social sciences
+education,2020,Firm choice,13105,Education and teaching,Social sciences
+education,2020,Insurance choice,290,Education and teaching,Social sciences
+education,2020,Other main scheme,1070,Education and teaching,Social sciences
+education,2020,Record of Prior Acceptance,1210,Education and teaching,Social sciences
+education,2021,Adjustment,5,Education and teaching,Social sciences
+education,2021,Clearing,1525,Education and teaching,Social sciences
+education,2021,Extra,130,Education and teaching,Social sciences
+education,2021,Firm choice,13380,Education and teaching,Social sciences
+education,2021,Insurance choice,325,Education and teaching,Social sciences
+education,2021,Other main scheme,815,Education and teaching,Social sciences
+education,2021,Record of Prior Acceptance,925,Education and teaching,Social sciences
+education,2022,Clearing,1665,Education and teaching,Social sciences
+education,2022,Extra,205,Education and teaching,Social sciences
+education,2022,Firm choice,12665,Education and teaching,Social sciences
+education,2022,Insurance choice,370,Education and teaching,Social sciences
+education,2022,Other main scheme,990,Education and teaching,Social sciences
+education,2022,Record of Prior Acceptance,1080,Education and teaching,Social sciences
+education,2023,Clearing,1820,Education and teaching,Social sciences
+education,2023,Extra,155,Education and teaching,Social sciences
+education,2023,Firm choice,10955,Education and teaching,Social sciences
+education,2023,Insurance choice,315,Education and teaching,Social sciences
+education,2023,Other main scheme,895,Education and teaching,Social sciences
+education,2023,Record of Prior Acceptance,1110,Education and teaching,Social sciences
+education,2024,Clearing,1845,Education and teaching,Social sciences
+education,2024,Extra,115,Education and teaching,Social sciences
+education,2024,Firm choice,10730,Education and teaching,Social sciences
+education,2024,Insurance choice,305,Education and teaching,Social sciences
+education,2024,Other main scheme,815,Education and teaching,Social sciences
+education,2024,Record of Prior Acceptance,1180,Education and teaching,Social sciences
+education,2025,Clearing,1790,Education and teaching,Social sciences
+education,2025,Extra,90,Education and teaching,Social sciences
+education,2025,Firm choice,10970,Education and teaching,Social sciences
+education,2025,Insurance choice,335,Education and teaching,Social sciences
+education,2025,Other main scheme,990,Education and teaching,Social sciences
+education,2025,Record of Prior Acceptance,1265,Education and teaching,Social sciences
+engineering,2019,Adjustment,45,Engineering,STEM
+engineering,2019,Clearing,4960,Engineering,STEM
+engineering,2019,Extra,195,Engineering,STEM
+engineering,2019,Firm choice,18380,Engineering,STEM
+engineering,2019,Insurance choice,2500,Engineering,STEM
+engineering,2019,Other main scheme,2635,Engineering,STEM
+engineering,2019,Record of Prior Acceptance,2010,Engineering,STEM
+engineering,2020,Adjustment,20,Engineering,STEM
+engineering,2020,Clearing,5640,Engineering,STEM
+engineering,2020,Extra,170,Engineering,STEM
+engineering,2020,Firm choice,19870,Engineering,STEM
+engineering,2020,Insurance choice,2240,Engineering,STEM
+engineering,2020,Other main scheme,2315,Engineering,STEM
+engineering,2020,Record of Prior Acceptance,2050,Engineering,STEM
+engineering,2021,Adjustment,55,Engineering,STEM
+engineering,2021,Clearing,3680,Engineering,STEM
+engineering,2021,Extra,220,Engineering,STEM
+engineering,2021,Firm choice,21240,Engineering,STEM
+engineering,2021,Insurance choice,2215,Engineering,STEM
+engineering,2021,Other main scheme,2260,Engineering,STEM
+engineering,2021,Record of Prior Acceptance,2055,Engineering,STEM
+engineering,2022,Clearing,4035,Engineering,STEM
+engineering,2022,Extra,250,Engineering,STEM
+engineering,2022,Firm choice,19500,Engineering,STEM
+engineering,2022,Insurance choice,2525,Engineering,STEM
+engineering,2022,Other main scheme,2585,Engineering,STEM
+engineering,2022,Record of Prior Acceptance,1925,Engineering,STEM
+engineering,2023,Clearing,4820,Engineering,STEM
+engineering,2023,Extra,260,Engineering,STEM
+engineering,2023,Firm choice,18380,Engineering,STEM
+engineering,2023,Insurance choice,2600,Engineering,STEM
+engineering,2023,Other main scheme,2425,Engineering,STEM
+engineering,2023,Record of Prior Acceptance,1820,Engineering,STEM
+engineering,2024,Clearing,5510,Engineering,STEM
+engineering,2024,Extra,225,Engineering,STEM
+engineering,2024,Firm choice,19570,Engineering,STEM
+engineering,2024,Insurance choice,3050,Engineering,STEM
+engineering,2024,Other main scheme,2475,Engineering,STEM
+engineering,2024,Record of Prior Acceptance,2020,Engineering,STEM
+engineering,2025,Clearing,6040,Engineering,STEM
+engineering,2025,Extra,255,Engineering,STEM
+engineering,2025,Firm choice,21850,Engineering,STEM
+engineering,2025,Insurance choice,3665,Engineering,STEM
+engineering,2025,Other main scheme,2960,Engineering,STEM
+engineering,2025,Record of Prior Acceptance,2105,Engineering,STEM
+humanities,2019,Adjustment,70,Humanities and languages,Arts and humanities
+humanities,2019,Clearing,4835,Humanities and languages,Arts and humanities
+humanities,2019,Extra,215,Humanities and languages,Arts and humanities
+humanities,2019,Firm choice,27375,Humanities and languages,Arts and humanities
+humanities,2019,Insurance choice,2835,Humanities and languages,Arts and humanities
+humanities,2019,Other main scheme,2435,Humanities and languages,Arts and humanities
+humanities,2019,Record of Prior Acceptance,760,Humanities and languages,Arts and humanities
+humanities,2020,Adjustment,30,Humanities and languages,Arts and humanities
+humanities,2020,Clearing,4840,Humanities and languages,Arts and humanities
+humanities,2020,Extra,220,Humanities and languages,Arts and humanities
+humanities,2020,Firm choice,27770,Humanities and languages,Arts and humanities
+humanities,2020,Insurance choice,1615,Humanities and languages,Arts and humanities
+humanities,2020,Other main scheme,1915,Humanities and languages,Arts and humanities
+humanities,2020,Record of Prior Acceptance,695,Humanities and languages,Arts and humanities
+humanities,2021,Adjustment,70,Humanities and languages,Arts and humanities
+humanities,2021,Clearing,2900,Humanities and languages,Arts and humanities
+humanities,2021,Extra,250,Humanities and languages,Arts and humanities
+humanities,2021,Firm choice,27740,Humanities and languages,Arts and humanities
+humanities,2021,Insurance choice,1600,Humanities and languages,Arts and humanities
+humanities,2021,Other main scheme,1500,Humanities and languages,Arts and humanities
+humanities,2021,Record of Prior Acceptance,635,Humanities and languages,Arts and humanities
+humanities,2022,Clearing,3445,Humanities and languages,Arts and humanities
+humanities,2022,Extra,310,Humanities and languages,Arts and humanities
+humanities,2022,Firm choice,25865,Humanities and languages,Arts and humanities
+humanities,2022,Insurance choice,2265,Humanities and languages,Arts and humanities
+humanities,2022,Other main scheme,1685,Humanities and languages,Arts and humanities
+humanities,2022,Record of Prior Acceptance,620,Humanities and languages,Arts and humanities
+humanities,2023,Clearing,3810,Humanities and languages,Arts and humanities
+humanities,2023,Extra,175,Humanities and languages,Arts and humanities
+humanities,2023,Firm choice,24845,Humanities and languages,Arts and humanities
+humanities,2023,Insurance choice,2730,Humanities and languages,Arts and humanities
+humanities,2023,Other main scheme,1485,Humanities and languages,Arts and humanities
+humanities,2023,Record of Prior Acceptance,550,Humanities and languages,Arts and humanities
+humanities,2024,Clearing,3690,Humanities and languages,Arts and humanities
+humanities,2024,Extra,160,Humanities and languages,Arts and humanities
+humanities,2024,Firm choice,25130,Humanities and languages,Arts and humanities
+humanities,2024,Insurance choice,2200,Humanities and languages,Arts and humanities
+humanities,2024,Other main scheme,1395,Humanities and languages,Arts and humanities
+humanities,2024,Record of Prior Acceptance,580,Humanities and languages,Arts and humanities
+humanities,2025,Clearing,3580,Humanities and languages,Arts and humanities
+humanities,2025,Extra,155,Humanities and languages,Arts and humanities
+humanities,2025,Firm choice,24030,Humanities and languages,Arts and humanities
+humanities,2025,Insurance choice,2260,Humanities and languages,Arts and humanities
+humanities,2025,Other main scheme,1595,Humanities and languages,Arts and humanities
+humanities,2025,Record of Prior Acceptance,680,Humanities and languages,Arts and humanities
+law,2019,Adjustment,40,Law,Social sciences
+law,2019,Clearing,4470,Law,Social sciences
+law,2019,Extra,235,Law,Social sciences
+law,2019,Firm choice,16365,Law,Social sciences
+law,2019,Insurance choice,2320,Law,Social sciences
+law,2019,Other main scheme,1700,Law,Social sciences
+law,2019,Record of Prior Acceptance,1150,Law,Social sciences
+law,2020,Adjustment,10,Law,Social sciences
+law,2020,Clearing,4730,Law,Social sciences
+law,2020,Extra,220,Law,Social sciences
+law,2020,Firm choice,18225,Law,Social sciences
+law,2020,Insurance choice,1860,Law,Social sciences
+law,2020,Other main scheme,1590,Law,Social sciences
+law,2020,Record of Prior Acceptance,1095,Law,Social sciences
+law,2021,Adjustment,50,Law,Social sciences
+law,2021,Clearing,3270,Law,Social sciences
+law,2021,Extra,245,Law,Social sciences
+law,2021,Firm choice,20135,Law,Social sciences
+law,2021,Insurance choice,1770,Law,Social sciences
+law,2021,Other main scheme,1395,Law,Social sciences
+law,2021,Record of Prior Acceptance,1105,Law,Social sciences
+law,2022,Clearing,4030,Law,Social sciences
+law,2022,Extra,300,Law,Social sciences
+law,2022,Firm choice,18600,Law,Social sciences
+law,2022,Insurance choice,2170,Law,Social sciences
+law,2022,Other main scheme,1725,Law,Social sciences
+law,2022,Record of Prior Acceptance,1035,Law,Social sciences
+law,2023,Clearing,4805,Law,Social sciences
+law,2023,Extra,230,Law,Social sciences
+law,2023,Firm choice,17910,Law,Social sciences
+law,2023,Insurance choice,2385,Law,Social sciences
+law,2023,Other main scheme,1745,Law,Social sciences
+law,2023,Record of Prior Acceptance,1120,Law,Social sciences
+law,2024,Clearing,4740,Law,Social sciences
+law,2024,Extra,260,Law,Social sciences
+law,2024,Firm choice,19400,Law,Social sciences
+law,2024,Insurance choice,2335,Law,Social sciences
+law,2024,Other main scheme,1805,Law,Social sciences
+law,2024,Record of Prior Acceptance,1295,Law,Social sciences
+law,2025,Clearing,4830,Law,Social sciences
+law,2025,Extra,260,Law,Social sciences
+law,2025,Firm choice,21260,Law,Social sciences
+law,2025,Insurance choice,2635,Law,Social sciences
+law,2025,Other main scheme,1885,Law,Social sciences
+law,2025,Record of Prior Acceptance,1570,Law,Social sciences
+mathematical_sciences,2019,Adjustment,25,Mathematical sciences,STEM
+mathematical_sciences,2019,Clearing,1465,Mathematical sciences,STEM
+mathematical_sciences,2019,Extra,50,Mathematical sciences,STEM
+mathematical_sciences,2019,Firm choice,6180,Mathematical sciences,STEM
+mathematical_sciences,2019,Insurance choice,1205,Mathematical sciences,STEM
+mathematical_sciences,2019,Other main scheme,645,Mathematical sciences,STEM
+mathematical_sciences,2019,Record of Prior Acceptance,170,Mathematical sciences,STEM
+mathematical_sciences,2020,Adjustment,10,Mathematical sciences,STEM
+mathematical_sciences,2020,Clearing,1570,Mathematical sciences,STEM
+mathematical_sciences,2020,Extra,55,Mathematical sciences,STEM
+mathematical_sciences,2020,Firm choice,7075,Mathematical sciences,STEM
+mathematical_sciences,2020,Insurance choice,960,Mathematical sciences,STEM
+mathematical_sciences,2020,Other main scheme,535,Mathematical sciences,STEM
+mathematical_sciences,2020,Record of Prior Acceptance,105,Mathematical sciences,STEM
+mathematical_sciences,2021,Adjustment,20,Mathematical sciences,STEM
+mathematical_sciences,2021,Clearing,1035,Mathematical sciences,STEM
+mathematical_sciences,2021,Extra,70,Mathematical sciences,STEM
+mathematical_sciences,2021,Firm choice,7485,Mathematical sciences,STEM
+mathematical_sciences,2021,Insurance choice,915,Mathematical sciences,STEM
+mathematical_sciences,2021,Other main scheme,490,Mathematical sciences,STEM
+mathematical_sciences,2021,Record of Prior Acceptance,125,Mathematical sciences,STEM
+mathematical_sciences,2022,Clearing,1255,Mathematical sciences,STEM
+mathematical_sciences,2022,Extra,90,Mathematical sciences,STEM
+mathematical_sciences,2022,Firm choice,6700,Mathematical sciences,STEM
+mathematical_sciences,2022,Insurance choice,1050,Mathematical sciences,STEM
+mathematical_sciences,2022,Other main scheme,565,Mathematical sciences,STEM
+mathematical_sciences,2022,Record of Prior Acceptance,110,Mathematical sciences,STEM
+mathematical_sciences,2023,Clearing,1480,Mathematical sciences,STEM
+mathematical_sciences,2023,Extra,65,Mathematical sciences,STEM
+mathematical_sciences,2023,Firm choice,6360,Mathematical sciences,STEM
+mathematical_sciences,2023,Insurance choice,1110,Mathematical sciences,STEM
+mathematical_sciences,2023,Other main scheme,550,Mathematical sciences,STEM
+mathematical_sciences,2023,Record of Prior Acceptance,105,Mathematical sciences,STEM
+mathematical_sciences,2024,Clearing,1520,Mathematical sciences,STEM
+mathematical_sciences,2024,Extra,55,Mathematical sciences,STEM
+mathematical_sciences,2024,Firm choice,6540,Mathematical sciences,STEM
+mathematical_sciences,2024,Insurance choice,1245,Mathematical sciences,STEM
+mathematical_sciences,2024,Other main scheme,520,Mathematical sciences,STEM
+mathematical_sciences,2024,Record of Prior Acceptance,115,Mathematical sciences,STEM
+mathematical_sciences,2025,Clearing,1455,Mathematical sciences,STEM
+mathematical_sciences,2025,Extra,65,Mathematical sciences,STEM
+mathematical_sciences,2025,Firm choice,7260,Mathematical sciences,STEM
+mathematical_sciences,2025,Insurance choice,1310,Mathematical sciences,STEM
+mathematical_sciences,2025,Other main scheme,550,Mathematical sciences,STEM
+mathematical_sciences,2025,Record of Prior Acceptance,90,Mathematical sciences,STEM
+medicine,2019,Adjustment,25,Medicine,Health
+medicine,2019,Clearing,925,Medicine,Health
+medicine,2019,Extra,140,Medicine,Health
+medicine,2019,Firm choice,8385,Medicine,Health
+medicine,2019,Insurance choice,315,Medicine,Health
+medicine,2019,Other main scheme,125,Medicine,Health
+medicine,2019,Record of Prior Acceptance,190,Medicine,Health
+medicine,2020,Adjustment,20,Medicine,Health
+medicine,2020,Clearing,1540,Medicine,Health
+medicine,2020,Extra,90,Medicine,Health
+medicine,2020,Firm choice,8925,Medicine,Health
+medicine,2020,Insurance choice,200,Medicine,Health
+medicine,2020,Other main scheme,150,Medicine,Health
+medicine,2020,Record of Prior Acceptance,190,Medicine,Health
+medicine,2021,Adjustment,5,Medicine,Health
+medicine,2021,Clearing,750,Medicine,Health
+medicine,2021,Extra,70,Medicine,Health
+medicine,2021,Firm choice,10100,Medicine,Health
+medicine,2021,Insurance choice,130,Medicine,Health
+medicine,2021,Other main scheme,150,Medicine,Health
+medicine,2021,Record of Prior Acceptance,340,Medicine,Health
+medicine,2022,Clearing,1140,Medicine,Health
+medicine,2022,Extra,250,Medicine,Health
+medicine,2022,Firm choice,8560,Medicine,Health
+medicine,2022,Insurance choice,90,Medicine,Health
+medicine,2022,Other main scheme,160,Medicine,Health
+medicine,2022,Record of Prior Acceptance,230,Medicine,Health
+medicine,2023,Clearing,1240,Medicine,Health
+medicine,2023,Extra,240,Medicine,Health
+medicine,2023,Firm choice,8860,Medicine,Health
+medicine,2023,Insurance choice,130,Medicine,Health
+medicine,2023,Other main scheme,125,Medicine,Health
+medicine,2023,Record of Prior Acceptance,330,Medicine,Health
+medicine,2024,Clearing,1105,Medicine,Health
+medicine,2024,Extra,215,Medicine,Health
+medicine,2024,Firm choice,9435,Medicine,Health
+medicine,2024,Insurance choice,235,Medicine,Health
+medicine,2024,Other main scheme,185,Medicine,Health
+medicine,2024,Record of Prior Acceptance,435,Medicine,Health
+medicine,2025,Clearing,970,Medicine,Health
+medicine,2025,Extra,210,Medicine,Health
+medicine,2025,Firm choice,9990,Medicine,Health
+medicine,2025,Insurance choice,350,Medicine,Health
+medicine,2025,Other main scheme,220,Medicine,Health
+medicine,2025,Record of Prior Acceptance,210,Medicine,Health
+nursing_midwifery,2019,Adjustment,10,Nursing and midwifery,Health
+nursing_midwifery,2019,Clearing,3285,Nursing and midwifery,Health
+nursing_midwifery,2019,Extra,385,Nursing and midwifery,Health
+nursing_midwifery,2019,Firm choice,22330,Nursing and midwifery,Health
+nursing_midwifery,2019,Insurance choice,630,Nursing and midwifery,Health
+nursing_midwifery,2019,Other main scheme,1995,Nursing and midwifery,Health
+nursing_midwifery,2019,Record of Prior Acceptance,1170,Nursing and midwifery,Health
+nursing_midwifery,2020,Clearing,4730,Nursing and midwifery,Health
+nursing_midwifery,2020,Extra,425,Nursing and midwifery,Health
+nursing_midwifery,2020,Firm choice,26225,Nursing and midwifery,Health
+nursing_midwifery,2020,Insurance choice,785,Nursing and midwifery,Health
+nursing_midwifery,2020,Other main scheme,3800,Nursing and midwifery,Health
+nursing_midwifery,2020,Record of Prior Acceptance,1220,Nursing and midwifery,Health
+nursing_midwifery,2021,Adjustment,5,Nursing and midwifery,Health
+nursing_midwifery,2021,Clearing,3415,Nursing and midwifery,Health
+nursing_midwifery,2021,Extra,530,Nursing and midwifery,Health
+nursing_midwifery,2021,Firm choice,29545,Nursing and midwifery,Health
+nursing_midwifery,2021,Insurance choice,785,Nursing and midwifery,Health
+nursing_midwifery,2021,Other main scheme,2095,Nursing and midwifery,Health
+nursing_midwifery,2021,Record of Prior Acceptance,895,Nursing and midwifery,Health
+nursing_midwifery,2022,Clearing,3805,Nursing and midwifery,Health
+nursing_midwifery,2022,Extra,575,Nursing and midwifery,Health
+nursing_midwifery,2022,Firm choice,25230,Nursing and midwifery,Health
+nursing_midwifery,2022,Insurance choice,625,Nursing and midwifery,Health
+nursing_midwifery,2022,Other main scheme,2385,Nursing and midwifery,Health
+nursing_midwifery,2022,Record of Prior Acceptance,1100,Nursing and midwifery,Health
+nursing_midwifery,2023,Clearing,4355,Nursing and midwifery,Health
+nursing_midwifery,2023,Extra,505,Nursing and midwifery,Health
+nursing_midwifery,2023,Firm choice,21665,Nursing and midwifery,Health
+nursing_midwifery,2023,Insurance choice,580,Nursing and midwifery,Health
+nursing_midwifery,2023,Other main scheme,2100,Nursing and midwifery,Health
+nursing_midwifery,2023,Record of Prior Acceptance,1485,Nursing and midwifery,Health
+nursing_midwifery,2024,Clearing,4500,Nursing and midwifery,Health
+nursing_midwifery,2024,Extra,375,Nursing and midwifery,Health
+nursing_midwifery,2024,Firm choice,21085,Nursing and midwifery,Health
+nursing_midwifery,2024,Insurance choice,655,Nursing and midwifery,Health
+nursing_midwifery,2024,Other main scheme,2510,Nursing and midwifery,Health
+nursing_midwifery,2024,Record of Prior Acceptance,1850,Nursing and midwifery,Health
+nursing_midwifery,2025,Clearing,4835,Nursing and midwifery,Health
+nursing_midwifery,2025,Extra,315,Nursing and midwifery,Health
+nursing_midwifery,2025,Firm choice,19860,Nursing and midwifery,Health
+nursing_midwifery,2025,Insurance choice,685,Nursing and midwifery,Health
+nursing_midwifery,2025,Other main scheme,3365,Nursing and midwifery,Health
+nursing_midwifery,2025,Record of Prior Acceptance,1835,Nursing and midwifery,Health
+physical_sciences,2019,Adjustment,30,Physical sciences,STEM
+physical_sciences,2019,Clearing,1740,Physical sciences,STEM
+physical_sciences,2019,Extra,70,Physical sciences,STEM
+physical_sciences,2019,Firm choice,8030,Physical sciences,STEM
+physical_sciences,2019,Insurance choice,1300,Physical sciences,STEM
+physical_sciences,2019,Other main scheme,970,Physical sciences,STEM
+physical_sciences,2019,Record of Prior Acceptance,195,Physical sciences,STEM
+physical_sciences,2020,Adjustment,15,Physical sciences,STEM
+physical_sciences,2020,Clearing,1845,Physical sciences,STEM
+physical_sciences,2020,Extra,75,Physical sciences,STEM
+physical_sciences,2020,Firm choice,8610,Physical sciences,STEM
+physical_sciences,2020,Insurance choice,955,Physical sciences,STEM
+physical_sciences,2020,Other main scheme,680,Physical sciences,STEM
+physical_sciences,2020,Record of Prior Acceptance,175,Physical sciences,STEM
+physical_sciences,2021,Adjustment,20,Physical sciences,STEM
+physical_sciences,2021,Clearing,985,Physical sciences,STEM
+physical_sciences,2021,Extra,80,Physical sciences,STEM
+physical_sciences,2021,Firm choice,8955,Physical sciences,STEM
+physical_sciences,2021,Insurance choice,955,Physical sciences,STEM
+physical_sciences,2021,Other main scheme,575,Physical sciences,STEM
+physical_sciences,2021,Record of Prior Acceptance,135,Physical sciences,STEM
+physical_sciences,2022,Clearing,1190,Physical sciences,STEM
+physical_sciences,2022,Extra,100,Physical sciences,STEM
+physical_sciences,2022,Firm choice,8400,Physical sciences,STEM
+physical_sciences,2022,Insurance choice,890,Physical sciences,STEM
+physical_sciences,2022,Other main scheme,705,Physical sciences,STEM
+physical_sciences,2022,Record of Prior Acceptance,120,Physical sciences,STEM
+physical_sciences,2023,Clearing,1445,Physical sciences,STEM
+physical_sciences,2023,Extra,95,Physical sciences,STEM
+physical_sciences,2023,Firm choice,7890,Physical sciences,STEM
+physical_sciences,2023,Insurance choice,1045,Physical sciences,STEM
+physical_sciences,2023,Other main scheme,720,Physical sciences,STEM
+physical_sciences,2023,Record of Prior Acceptance,120,Physical sciences,STEM
+physical_sciences,2024,Clearing,1595,Physical sciences,STEM
+physical_sciences,2024,Extra,80,Physical sciences,STEM
+physical_sciences,2024,Firm choice,8225,Physical sciences,STEM
+physical_sciences,2024,Insurance choice,1080,Physical sciences,STEM
+physical_sciences,2024,Other main scheme,770,Physical sciences,STEM
+physical_sciences,2024,Record of Prior Acceptance,175,Physical sciences,STEM
+physical_sciences,2025,Clearing,1380,Physical sciences,STEM
+physical_sciences,2025,Extra,55,Physical sciences,STEM
+physical_sciences,2025,Firm choice,8460,Physical sciences,STEM
+physical_sciences,2025,Insurance choice,1250,Physical sciences,STEM
+physical_sciences,2025,Other main scheme,740,Physical sciences,STEM
+physical_sciences,2025,Record of Prior Acceptance,140,Physical sciences,STEM
+psychology,2019,Adjustment,40,Psychology,Social sciences
+psychology,2019,Clearing,3595,Psychology,Social sciences
+psychology,2019,Extra,230,Psychology,Social sciences
+psychology,2019,Firm choice,17735,Psychology,Social sciences
+psychology,2019,Insurance choice,2020,Psychology,Social sciences
+psychology,2019,Other main scheme,1610,Psychology,Social sciences
+psychology,2019,Record of Prior Acceptance,1095,Psychology,Social sciences
+psychology,2020,Adjustment,5,Psychology,Social sciences
+psychology,2020,Clearing,4105,Psychology,Social sciences
+psychology,2020,Extra,245,Psychology,Social sciences
+psychology,2020,Firm choice,19510,Psychology,Social sciences
+psychology,2020,Insurance choice,1805,Psychology,Social sciences
+psychology,2020,Other main scheme,1665,Psychology,Social sciences
+psychology,2020,Record of Prior Acceptance,1135,Psychology,Social sciences
+psychology,2021,Adjustment,35,Psychology,Social sciences
+psychology,2021,Clearing,2725,Psychology,Social sciences
+psychology,2021,Extra,260,Psychology,Social sciences
+psychology,2021,Firm choice,20480,Psychology,Social sciences
+psychology,2021,Insurance choice,1710,Psychology,Social sciences
+psychology,2021,Other main scheme,1430,Psychology,Social sciences
+psychology,2021,Record of Prior Acceptance,985,Psychology,Social sciences
+psychology,2022,Clearing,3290,Psychology,Social sciences
+psychology,2022,Extra,300,Psychology,Social sciences
+psychology,2022,Firm choice,19245,Psychology,Social sciences
+psychology,2022,Insurance choice,2245,Psychology,Social sciences
+psychology,2022,Other main scheme,1580,Psychology,Social sciences
+psychology,2022,Record of Prior Acceptance,990,Psychology,Social sciences
+psychology,2023,Clearing,3715,Psychology,Social sciences
+psychology,2023,Extra,220,Psychology,Social sciences
+psychology,2023,Firm choice,18000,Psychology,Social sciences
+psychology,2023,Insurance choice,2415,Psychology,Social sciences
+psychology,2023,Other main scheme,1460,Psychology,Social sciences
+psychology,2023,Record of Prior Acceptance,965,Psychology,Social sciences
+psychology,2024,Clearing,3520,Psychology,Social sciences
+psychology,2024,Extra,180,Psychology,Social sciences
+psychology,2024,Firm choice,17905,Psychology,Social sciences
+psychology,2024,Insurance choice,1970,Psychology,Social sciences
+psychology,2024,Other main scheme,1365,Psychology,Social sciences
+psychology,2024,Record of Prior Acceptance,1085,Psychology,Social sciences
+psychology,2025,Clearing,3560,Psychology,Social sciences
+psychology,2025,Extra,175,Psychology,Social sciences
+psychology,2025,Firm choice,17840,Psychology,Social sciences
+psychology,2025,Insurance choice,1840,Psychology,Social sciences
+psychology,2025,Other main scheme,1460,Psychology,Social sciences
+psychology,2025,Record of Prior Acceptance,1725,Psychology,Social sciences
+social_sciences,2019,Adjustment,75,Social sciences,Social sciences
+social_sciences,2019,Clearing,9890,Social sciences,Social sciences
+social_sciences,2019,Extra,575,Social sciences,Social sciences
+social_sciences,2019,Firm choice,38295,Social sciences,Social sciences
+social_sciences,2019,Insurance choice,4235,Social sciences,Social sciences
+social_sciences,2019,Other main scheme,4880,Social sciences,Social sciences
+social_sciences,2019,Record of Prior Acceptance,6995,Social sciences,Social sciences
+social_sciences,2020,Adjustment,35,Social sciences,Social sciences
+social_sciences,2020,Clearing,10630,Social sciences,Social sciences
+social_sciences,2020,Extra,555,Social sciences,Social sciences
+social_sciences,2020,Firm choice,40885,Social sciences,Social sciences
+social_sciences,2020,Insurance choice,3490,Social sciences,Social sciences
+social_sciences,2020,Other main scheme,4445,Social sciences,Social sciences
+social_sciences,2020,Record of Prior Acceptance,5890,Social sciences,Social sciences
+social_sciences,2021,Adjustment,80,Social sciences,Social sciences
+social_sciences,2021,Clearing,6960,Social sciences,Social sciences
+social_sciences,2021,Extra,635,Social sciences,Social sciences
+social_sciences,2021,Firm choice,44230,Social sciences,Social sciences
+social_sciences,2021,Insurance choice,3400,Social sciences,Social sciences
+social_sciences,2021,Other main scheme,3600,Social sciences,Social sciences
+social_sciences,2021,Record of Prior Acceptance,4985,Social sciences,Social sciences
+social_sciences,2022,Clearing,8085,Social sciences,Social sciences
+social_sciences,2022,Extra,695,Social sciences,Social sciences
+social_sciences,2022,Firm choice,37950,Social sciences,Social sciences
+social_sciences,2022,Insurance choice,3875,Social sciences,Social sciences
+social_sciences,2022,Other main scheme,3955,Social sciences,Social sciences
+social_sciences,2022,Record of Prior Acceptance,4690,Social sciences,Social sciences
+social_sciences,2023,Clearing,8660,Social sciences,Social sciences
+social_sciences,2023,Extra,505,Social sciences,Social sciences
+social_sciences,2023,Firm choice,35520,Social sciences,Social sciences
+social_sciences,2023,Insurance choice,4380,Social sciences,Social sciences
+social_sciences,2023,Other main scheme,3600,Social sciences,Social sciences
+social_sciences,2023,Record of Prior Acceptance,4350,Social sciences,Social sciences
+social_sciences,2024,Clearing,8755,Social sciences,Social sciences
+social_sciences,2024,Extra,415,Social sciences,Social sciences
+social_sciences,2024,Firm choice,35165,Social sciences,Social sciences
+social_sciences,2024,Insurance choice,3710,Social sciences,Social sciences
+social_sciences,2024,Other main scheme,3685,Social sciences,Social sciences
+social_sciences,2024,Record of Prior Acceptance,4390,Social sciences,Social sciences
+social_sciences,2025,Clearing,9290,Social sciences,Social sciences
+social_sciences,2025,Extra,425,Social sciences,Social sciences
+social_sciences,2025,Firm choice,35780,Social sciences,Social sciences
+social_sciences,2025,Insurance choice,4060,Social sciences,Social sciences
+social_sciences,2025,Other main scheme,4190,Social sciences,Social sciences
+social_sciences,2025,Record of Prior Acceptance,4515,Social sciences,Social sciences

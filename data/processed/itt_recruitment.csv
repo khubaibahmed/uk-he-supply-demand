@@ -1,0 +1,221 @@
+subject,postgraduate_entrants,target,pct_of_target,self_funded_entrants,academic_year_start,academic_year,self_funded_in_headline,shortfall,is_shortage_subject,ucas_group_key
+Art & Design,506,794,64,,2015,2015/16,False,288,False,
+Art & Design,516,633,82,,2016,2016/17,False,117,False,
+Art & Design,422,577,73,,2017,2017/18,False,155,False,
+Art & Design,473,646,73,,2018,2018/19,False,173,False,
+Art & Design,413,668,62,8.0,2019,2019/20,False,255,False,
+Art & Design,889,681,131,26.0,2020,2020/21,False,-208,False,
+Art & Design,778,580,134,10.0,2021,2021/22,False,-198,False,
+Art & Design,465,530,88,23.0,2022,2022/23,False,65,False,
+Art & Design,369,825,45,32.0,2023,2023/24,False,456,False,
+Art & Design,701,1095,64,21.0,2024,2024/25,False,394,False,
+Art & Design,877,680,129,,2025,2025/26,True,-197,False,
+Biology,1058,1178,90,,2015,2015/16,False,120,False,biological_sciences
+Biology,1329,1178,113,,2016,2016/17,False,-151,False,biological_sciences
+Biology,1004,1188,85,,2017,2017/18,False,184,False,biological_sciences
+Biology,1819,1188,153,,2018,2018/19,False,-631,False,biological_sciences
+Biology,1934,1192,162,12.0,2019,2019/20,False,-742,False,biological_sciences
+Biology,2021,1116,181,86.0,2020,2020/21,False,-905,False,biological_sciences
+Biology,909,820,111,9.0,2021,2021/22,False,-89,False,biological_sciences
+Biology,643,780,82,32.0,2022,2022/23,False,137,False,biological_sciences
+Biology,922,1050,88,26.0,2023,2023/24,False,128,False,biological_sciences
+Biology,1294,1120,116,20.0,2024,2024/25,False,-174,False,biological_sciences
+Biology,1506,985,153,,2025,2025/26,True,-521,False,biological_sciences
+Business Studies,200,313,64,,2015,2015/16,False,113,False,
+Business Studies,213,252,85,,2016,2016/17,False,39,False,
+Business Studies,170,218,78,,2017,2017/18,False,48,False,
+Business Studies,180,241,75,,2018,2018/19,False,61,False,
+Business Studies,185,348,53,16.0,2019,2019/20,False,163,False,
+Business Studies,383,397,96,19.0,2020,2020/21,False,14,False,
+Business Studies,330,725,46,12.0,2021,2021/22,False,395,False,
+Business Studies,223,635,35,30.0,2022,2022/23,False,412,False,
+Business Studies,198,1195,17,28.0,2023,2023/24,False,997,False,
+Business Studies,191,1200,16,23.0,2024,2024/25,False,1009,False,
+Business Studies,273,900,30,,2025,2025/26,True,627,False,
+Chemistry,985,1053,94,,2015,2015/16,False,68,True,physical_sciences
+Chemistry,1009,1053,96,,2016,2016/17,False,44,True,physical_sciences
+Chemistry,864,1053,82,,2017,2017/18,False,189,True,physical_sciences
+Chemistry,838,1053,80,,2018,2018/19,False,215,True,physical_sciences
+Chemistry,767,1152,67,16.0,2019,2019/20,False,385,True,physical_sciences
+Chemistry,848,1144,74,37.0,2020,2020/21,False,296,True,physical_sciences
+Chemistry,1063,1080,98,7.0,2021,2021/22,False,17,True,physical_sciences
+Chemistry,735,885,83,32.0,2022,2022/23,False,150,True,physical_sciences
+Chemistry,754,1195,63,22.0,2023,2023/24,False,441,True,physical_sciences
+Chemistry,748,1220,61,12.0,2024,2024/25,False,472,True,physical_sciences
+Chemistry,878,730,120,,2025,2025/26,True,-148,True,physical_sciences
+Computing,504,723,70,,2015,2015/16,False,219,True,computing
+Computing,487,723,67,,2016,2016/17,False,236,True,computing
+Computing,451,723,62,,2017,2017/18,False,272,True,computing
+Computing,540,723,75,,2018,2018/19,False,183,True,computing
+Computing,471,631,75,4.0,2019,2019/20,False,160,True,computing
+Computing,592,621,95,9.0,2020,2020/21,False,29,True,computing
+Computing,549,840,65,4.0,2021,2021/22,False,291,True,computing
+Computing,331,1145,29,9.0,2022,2022/23,False,814,True,computing
+Computing,411,1170,35,11.0,2023,2023/24,False,759,True,computing
+Computing,488,1330,37,8.0,2024,2024/25,False,842,True,computing
+Computing,723,895,81,,2025,2025/26,True,172,True,computing
+Design & Technology,513,1279,40,,2015,2015/16,False,766,False,
+Design & Technology,417,1034,40,,2016,2016/17,False,617,False,
+Design & Technology,302,917,33,,2017,2017/18,False,615,False,
+Design & Technology,299,1167,26,,2018,2018/19,False,868,False,
+Design & Technology,432,1022,42,9.0,2019,2019/20,False,590,False,
+Design & Technology,654,919,71,24.0,2020,2020/21,False,265,False,
+Design & Technology,332,1475,23,6.0,2021,2021/22,False,1143,False,
+Design & Technology,433,1825,24,11.0,2022,2022/23,False,1392,False,
+Design & Technology,573,2110,27,16.0,2023,2023/24,False,1537,False,
+Design & Technology,612,1565,39,10.0,2024,2024/25,False,953,False,
+Design & Technology,688,965,71,,2025,2025/26,True,277,False,
+English,2370,2253,105,,2015,2015/16,False,-117,False,
+English,2167,2253,96,,2016,2016/17,False,86,False,
+English,2126,2426,88,,2017,2017/18,False,300,False,
+English,2846,2558,111,,2018,2018/19,False,-288,False,
+English,2901,2654,109,38.0,2019,2019/20,False,-247,False,
+English,3081,2544,121,96.0,2020,2020/21,False,-537,False,
+English,2227,1980,112,60.0,2021,2021/22,False,-247,False,
+English,1726,2100,82,61.0,2022,2022/23,False,374,False,
+English,2189,3035,72,71.0,2023,2023/24,False,846,False,
+English,2273,2290,99,43.0,2024,2024/25,False,17,False,
+English,2083,1950,107,,2025,2025/26,True,-133,False,
+Geography,642,778,83,,2015,2015/16,False,136,False,
+Geography,896,778,115,,2016,2016/17,False,-118,False,
+Geography,1191,1531,78,,2017,2017/18,False,340,False,
+Geography,1307,1531,85,,2018,2018/19,False,224,False,
+Geography,1312,1116,118,16.0,2019,2019/20,False,-196,False,
+Geography,1183,929,127,20.0,2020,2020/21,False,-254,False,
+Geography,612,745,82,15.0,2021,2021/22,False,133,False,
+Geography,640,945,68,21.0,2022,2022/23,False,305,False,
+Geography,822,1485,55,17.0,2023,2023/24,False,663,False,
+Geography,855,945,90,13.0,2024,2024/25,False,90,False,
+Geography,1048,935,112,,2025,2025/26,True,-113,False,
+History,918,816,113,,2015,2015/16,False,-102,False,
+History,901,816,110,,2016,2016/17,False,-85,False,
+History,1155,1160,100,,2017,2017/18,False,5,False,
+History,1190,1180,101,,2018,2018/19,False,-10,False,
+History,1457,1273,114,19.0,2019,2019/20,False,-184,False,
+History,1644,982,167,24.0,2020,2020/21,False,-662,False,
+History,1495,780,192,12.0,2021,2021/22,False,-715,False,
+History,1099,850,129,27.0,2022,2022/23,False,-249,False,
+History,931,800,116,37.0,2023,2023/24,False,-131,False,
+History,877,725,121,31.0,2024,2024/25,False,-152,False,
+History,1002,790,127,,2025,2025/26,True,-212,False,
+Mathematics,2452,2581,95,,2015,2015/16,False,129,True,mathematical_sciences
+Mathematics,2547,3102,82,,2016,2016/17,False,555,True,mathematical_sciences
+Mathematics,2384,3102,77,,2017,2017/18,False,718,True,mathematical_sciences
+Mathematics,2174,3116,70,,2018,2018/19,False,942,True,mathematical_sciences
+Mathematics,2157,3343,65,40.0,2019,2019/20,False,1186,True,mathematical_sciences
+Mathematics,2744,3307,83,79.0,2020,2020/21,False,563,True,mathematical_sciences
+Mathematics,2512,2800,90,17.0,2021,2021/22,False,288,True,mathematical_sciences
+Mathematics,1799,2040,88,70.0,2022,2022/23,False,241,True,mathematical_sciences
+Mathematics,1804,2960,61,73.0,2023,2023/24,False,1156,True,mathematical_sciences
+Mathematics,2157,3065,70,68.0,2024,2024/25,False,908,True,mathematical_sciences
+Mathematics,2628,2300,114,,2025,2025/26,True,-328,True,mathematical_sciences
+Modern Foreign Languages,1392,1583,88,,2015,2015/16,False,191,False,
+Modern Foreign Languages,1471,1583,93,,2016,2016/17,False,112,False,
+Modern Foreign Languages,1434,1583,91,,2017,2017/18,False,149,False,
+Modern Foreign Languages,1470,1669,88,,2018,2018/19,False,199,False,
+Modern Foreign Languages,1455,2269,64,44.0,2019,2019/20,False,814,False,
+Modern Foreign Languages,1669,2361,71,55.0,2020,2020/21,False,692,False,
+Modern Foreign Languages,1083,1545,70,24.0,2021,2021/22,False,462,False,
+Modern Foreign Languages,768,2170,35,59.0,2022,2022/23,False,1402,False,
+Modern Foreign Languages,997,2985,33,108.0,2023,2023/24,False,1988,False,
+Modern Foreign Languages,1126,2560,44,107.0,2024,2024/25,False,1434,False,
+Modern Foreign Languages,1422,1520,94,,2025,2025/26,True,98,False,
+Music,353,481,73,,2015,2015/16,False,128,False,
+Music,357,399,89,,2016,2016/17,False,42,False,
+Music,295,393,75,,2017,2017/18,False,98,False,
+Music,300,409,73,,2018,2018/19,False,109,False,
+Music,312,392,80,17.0,2019,2019/20,False,80,False,
+Music,467,385,121,11.0,2020,2020/21,False,-82,False,
+Music,381,540,71,14.0,2021,2021/22,False,159,False,
+Music,292,470,62,26.0,2022,2022/23,False,178,False,
+Music,216,790,27,22.0,2023,2023/24,False,574,False,
+Music,325,820,40,20.0,2024,2024/25,False,495,False,
+Music,369,565,65,,2025,2025/26,True,196,False,
+Other,902,1777,51,,2015,2015/16,False,875,False,
+Other,797,1285,62,,2016,2016/17,False,488,False,
+Other,648,1157,56,,2017,2017/18,False,509,False,
+Other,694,1253,55,,2018,2018/19,False,559,False,
+Other,570,1015,56,20.0,2019,2019/20,False,445,False,
+Other,844,1053,80,27.0,2020,2020/21,False,209,False,
+Other,985,2310,43,14.0,2021,2021/22,False,1325,False,
+Other,713,2530,28,19.0,2022,2022/23,False,1817,False,
+Other,522,2550,20,42.0,2023,2023/24,False,2028,False,
+Other,523,2565,20,27.0,2024,2024/25,False,2042,False,
+Other,612,3140,19,,2025,2025/26,True,2528,False,
+Physical Education,1235,1227,101,,2015,2015/16,False,-8,False,
+Physical Education,1087,999,109,,2016,2016/17,False,-88,False,
+Physical Education,1103,999,110,,2017,2017/18,False,-104,False,
+Physical Education,1242,1078,115,,2018,2018/19,False,-164,False,
+Physical Education,1276,1222,104,96.0,2019,2019/20,False,-54,False,
+Physical Education,1527,1200,127,122.0,2020,2020/21,False,-327,False,
+Physical Education,1633,1010,162,13.0,2021,2021/22,False,-623,False,
+Physical Education,1393,980,142,106.0,2022,2022/23,False,-413,False,
+Physical Education,1323,735,180,164.0,2023,2023/24,False,-588,False,
+Physical Education,1332,625,213,90.0,2024,2024/25,False,-707,False,
+Physical Education,1478,725,204,,2025,2025/26,True,-753,False,
+Physics,740,1055,70,,2015,2015/16,False,315,True,physical_sciences
+Physics,833,1055,79,,2016,2016/17,False,222,True,physical_sciences
+Physics,696,1055,66,,2017,2017/18,False,359,True,physical_sciences
+Physics,579,1219,47,,2018,2018/19,False,640,True,physical_sciences
+Physics,524,1265,41,27.0,2019,2019/20,False,741,True,physical_sciences
+Physics,503,1336,38,11.0,2020,2020/21,False,833,True,physical_sciences
+Physics,532,2530,21,7.0,2021,2021/22,False,1998,True,physical_sciences
+Physics,427,2610,16,30.0,2022,2022/23,False,2183,True,physical_sciences
+Physics,466,2820,17,98.0,2023,2023/24,False,2354,True,physical_sciences
+Physics,679,2250,30,119.0,2024,2024/25,False,1571,True,physical_sciences
+Physics,1095,1410,78,,2025,2025/26,True,315,True,physical_sciences
+Primary,12578,11245,112,,2015,2015/16,False,-1333,False,
+Primary,11288,11489,98,,2016,2016/17,False,201,False,
+Primary,12500,12121,103,,2017,2017/18,False,-379,False,
+Primary,12888,12552,103,,2018,2018/19,False,-336,False,
+Primary,12092,13003,93,272.0,2019,2019/20,False,911,False,
+Primary,14147,11467,123,450.0,2020,2020/21,False,-2680,False,
+Primary,14001,10800,130,191.0,2021,2021/22,False,-3201,False,
+Primary,10638,11655,91,372.0,2022,2022/23,False,1017,False,
+Primary,8644,9180,94,481.0,2023,2023/24,False,536,False,
+Primary,8473,9400,90,380.0,2024,2024/25,False,927,False,
+Primary,9815,7650,128,,2025,2025/26,True,-2165,False,
+Religious Education,413,650,64,,2015,2015/16,False,237,False,
+Religious Education,434,544,80,,2016,2016/17,False,110,False,
+Religious Education,401,643,62,,2017,2017/18,False,242,False,
+Religious Education,376,643,58,,2018,2018/19,False,267,False,
+Religious Education,494,525,94,14.0,2019,2019/20,False,31,False,
+Religious Education,657,510,129,14.0,2020,2020/21,False,-147,False,
+Religious Education,431,470,92,15.0,2021,2021/22,False,39,False,
+Religious Education,336,450,75,17.0,2022,2022/23,False,114,False,
+Religious Education,269,655,41,18.0,2023,2023/24,False,386,False,
+Religious Education,451,580,78,11.0,2024,2024/25,False,129,False,
+Religious Education,492,780,63,,2025,2025/26,True,288,False,
+Secondary,15183,18541,82,,2015,2015/16,False,3358,False,
+Secondary,15461,17688,87,,2016,2016/17,False,2227,False,
+Secondary,14646,18726,78,,2017,2017/18,False,4080,False,
+Secondary,16327,19674,83,,2018,2018/19,False,3347,False,
+Secondary,16660,20087,83,396.0,2019,2019/20,False,3427,False,
+Secondary,19706,19485,101,660.0,2020,2020/21,False,-221,False,
+Secondary,15852,20230,78,239.0,2021,2021/22,False,4378,False,
+Secondary,12023,20945,57,573.0,2022,2022/23,False,8922,False,
+Secondary,12766,26360,48,785.0,2023,2023/24,False,13594,False,
+Secondary,14632,23955,61,623.0,2024,2024/25,False,9323,False,
+Secondary,17174,19270,89,,2025,2025/26,True,2096,False,
+Total,27761,29787,93,,2015,2015/16,False,2026,False,
+Total,26749,29176,92,,2016,2016/17,False,2427,False,
+Total,27146,30847,88,,2017,2017/18,False,3701,False,
+Total,29215,32226,91,,2018,2018/19,False,3011,False,
+Total,28752,33090,87,668.0,2019,2019/20,False,4338,False,
+Total,33853,30952,109,1110.0,2020,2020/21,False,-2901,False,
+Total,29853,31030,96,430.0,2021,2021/22,False,1177,False,
+Total,22661,32600,70,945.0,2022,2022/23,False,9939,False,
+Total,21410,35540,60,1266.0,2023,2023/24,False,14130,False,
+Total,23105,33355,69,1003.0,2024,2024/25,False,10250,False,
+Total,26989,26920,100,,2025,2025/26,True,-69,False,
+Total Science,2783,3286,85,,2015,2015/16,False,503,False,
+Total Science,3171,3286,97,,2016,2016/17,False,115,False,
+Total Science,2564,3296,78,,2017,2017/18,False,732,False,
+Total Science,3236,3460,94,,2018,2018/19,False,224,False,
+Total Science,3225,3609,89,55.0,2019,2019/20,False,384,False,
+Total Science,3372,3596,94,134.0,2020,2020/21,False,224,False,
+Total Science,2504,4430,57,23.0,2021,2021/22,False,1926,False,
+Total Science,1805,4275,42,94.0,2022,2022/23,False,2470,False,
+Total Science,2142,5065,42,146.0,2023,2023/24,False,2923,False,
+Total Science,2721,4590,59,151.0,2024,2024/25,False,1869,False,
+Total Science,3479,3125,111,,2025,2025/26,True,-354,False,

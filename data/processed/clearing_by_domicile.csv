@@ -1,0 +1,211 @@
+group_key,year,domicile_group,clearing_acceptances,group_label,family
+allied_health,2019,International,520,Health and care (allied),Health
+allied_health,2019,UK,9175,Health and care (allied),Health
+allied_health,2020,International,555,Health and care (allied),Health
+allied_health,2020,UK,11145,Health and care (allied),Health
+allied_health,2021,International,375,Health and care (allied),Health
+allied_health,2021,UK,8005,Health and care (allied),Health
+allied_health,2022,International,340,Health and care (allied),Health
+allied_health,2022,UK,9640,Health and care (allied),Health
+allied_health,2023,International,425,Health and care (allied),Health
+allied_health,2023,UK,10990,Health and care (allied),Health
+allied_health,2024,International,460,Health and care (allied),Health
+allied_health,2024,UK,11245,Health and care (allied),Health
+allied_health,2025,International,475,Health and care (allied),Health
+allied_health,2025,UK,11740,Health and care (allied),Health
+biological_sciences,2019,International,325,Biological and sport sciences,STEM
+biological_sciences,2019,UK,4500,Biological and sport sciences,STEM
+biological_sciences,2020,International,415,Biological and sport sciences,STEM
+biological_sciences,2020,UK,4630,Biological and sport sciences,STEM
+biological_sciences,2021,International,200,Biological and sport sciences,STEM
+biological_sciences,2021,UK,3385,Biological and sport sciences,STEM
+biological_sciences,2022,International,225,Biological and sport sciences,STEM
+biological_sciences,2022,UK,3985,Biological and sport sciences,STEM
+biological_sciences,2023,International,220,Biological and sport sciences,STEM
+biological_sciences,2023,UK,4210,Biological and sport sciences,STEM
+biological_sciences,2024,International,200,Biological and sport sciences,STEM
+biological_sciences,2024,UK,4030,Biological and sport sciences,STEM
+biological_sciences,2025,International,210,Biological and sport sciences,STEM
+biological_sciences,2025,UK,4020,Biological and sport sciences,STEM
+business,2019,International,1680,Business and management,Social sciences
+business,2019,UK,9510,Business and management,Social sciences
+business,2020,International,1835,Business and management,Social sciences
+business,2020,UK,10715,Business and management,Social sciences
+business,2021,International,1050,Business and management,Social sciences
+business,2021,UK,7405,Business and management,Social sciences
+business,2022,International,1040,Business and management,Social sciences
+business,2022,UK,9390,Business and management,Social sciences
+business,2023,International,1130,Business and management,Social sciences
+business,2023,UK,10705,Business and management,Social sciences
+business,2024,International,1200,Business and management,Social sciences
+business,2024,UK,10705,Business and management,Social sciences
+business,2025,International,1135,Business and management,Social sciences
+business,2025,UK,10930,Business and management,Social sciences
+computing,2019,International,455,Computing,STEM
+computing,2019,UK,3465,Computing,STEM
+computing,2020,International,590,Computing,STEM
+computing,2020,UK,4280,Computing,STEM
+computing,2021,International,380,Computing,STEM
+computing,2021,UK,3225,Computing,STEM
+computing,2022,International,355,Computing,STEM
+computing,2022,UK,4355,Computing,STEM
+computing,2023,International,445,Computing,STEM
+computing,2023,UK,5355,Computing,STEM
+computing,2024,International,400,Computing,STEM
+computing,2024,UK,5710,Computing,STEM
+computing,2025,International,365,Computing,STEM
+computing,2025,UK,5315,Computing,STEM
+creative_arts,2019,International,395,Creative arts and design,Arts and humanities
+creative_arts,2019,UK,3725,Creative arts and design,Arts and humanities
+creative_arts,2020,International,500,Creative arts and design,Arts and humanities
+creative_arts,2020,UK,4240,Creative arts and design,Arts and humanities
+creative_arts,2021,International,235,Creative arts and design,Arts and humanities
+creative_arts,2021,UK,3675,Creative arts and design,Arts and humanities
+creative_arts,2022,International,255,Creative arts and design,Arts and humanities
+creative_arts,2022,UK,3645,Creative arts and design,Arts and humanities
+creative_arts,2023,International,230,Creative arts and design,Arts and humanities
+creative_arts,2023,UK,3710,Creative arts and design,Arts and humanities
+creative_arts,2024,International,170,Creative arts and design,Arts and humanities
+creative_arts,2024,UK,3580,Creative arts and design,Arts and humanities
+creative_arts,2025,International,200,Creative arts and design,Arts and humanities
+creative_arts,2025,UK,3465,Creative arts and design,Arts and humanities
+education,2019,International,45,Education and teaching,Social sciences
+education,2019,UK,1755,Education and teaching,Social sciences
+education,2020,International,110,Education and teaching,Social sciences
+education,2020,UK,2010,Education and teaching,Social sciences
+education,2021,International,60,Education and teaching,Social sciences
+education,2021,UK,1455,Education and teaching,Social sciences
+education,2022,International,50,Education and teaching,Social sciences
+education,2022,UK,1625,Education and teaching,Social sciences
+education,2023,International,65,Education and teaching,Social sciences
+education,2023,UK,1755,Education and teaching,Social sciences
+education,2024,International,80,Education and teaching,Social sciences
+education,2024,UK,1775,Education and teaching,Social sciences
+education,2025,International,70,Education and teaching,Social sciences
+education,2025,UK,1725,Education and teaching,Social sciences
+engineering,2019,International,755,Engineering,STEM
+engineering,2019,UK,4165,Engineering,STEM
+engineering,2020,International,880,Engineering,STEM
+engineering,2020,UK,4745,Engineering,STEM
+engineering,2021,International,490,Engineering,STEM
+engineering,2021,UK,3195,Engineering,STEM
+engineering,2022,International,455,Engineering,STEM
+engineering,2022,UK,3580,Engineering,STEM
+engineering,2023,International,470,Engineering,STEM
+engineering,2023,UK,4360,Engineering,STEM
+engineering,2024,International,510,Engineering,STEM
+engineering,2024,UK,5005,Engineering,STEM
+engineering,2025,International,485,Engineering,STEM
+engineering,2025,UK,5530,Engineering,STEM
+humanities,2019,International,340,Humanities and languages,Arts and humanities
+humanities,2019,UK,4490,Humanities and languages,Arts and humanities
+humanities,2020,International,365,Humanities and languages,Arts and humanities
+humanities,2020,UK,4465,Humanities and languages,Arts and humanities
+humanities,2021,International,175,Humanities and languages,Arts and humanities
+humanities,2021,UK,2710,Humanities and languages,Arts and humanities
+humanities,2022,International,185,Humanities and languages,Arts and humanities
+humanities,2022,UK,3255,Humanities and languages,Arts and humanities
+humanities,2023,International,225,Humanities and languages,Arts and humanities
+humanities,2023,UK,3590,Humanities and languages,Arts and humanities
+humanities,2024,International,195,Humanities and languages,Arts and humanities
+humanities,2024,UK,3490,Humanities and languages,Arts and humanities
+humanities,2025,International,190,Humanities and languages,Arts and humanities
+humanities,2025,UK,3385,Humanities and languages,Arts and humanities
+law,2019,International,525,Law,Social sciences
+law,2019,UK,3950,Law,Social sciences
+law,2020,International,540,Law,Social sciences
+law,2020,UK,4185,Law,Social sciences
+law,2021,International,360,Law,Social sciences
+law,2021,UK,2915,Law,Social sciences
+law,2022,International,360,Law,Social sciences
+law,2022,UK,3670,Law,Social sciences
+law,2023,International,370,Law,Social sciences
+law,2023,UK,4435,Law,Social sciences
+law,2024,International,345,Law,Social sciences
+law,2024,UK,4395,Law,Social sciences
+law,2025,International,320,Law,Social sciences
+law,2025,UK,4510,Law,Social sciences
+mathematical_sciences,2019,International,210,Mathematical sciences,STEM
+mathematical_sciences,2019,UK,1260,Mathematical sciences,STEM
+mathematical_sciences,2020,International,305,Mathematical sciences,STEM
+mathematical_sciences,2020,UK,1260,Mathematical sciences,STEM
+mathematical_sciences,2021,International,170,Mathematical sciences,STEM
+mathematical_sciences,2021,UK,865,Mathematical sciences,STEM
+mathematical_sciences,2022,International,200,Mathematical sciences,STEM
+mathematical_sciences,2022,UK,1055,Mathematical sciences,STEM
+mathematical_sciences,2023,International,175,Mathematical sciences,STEM
+mathematical_sciences,2023,UK,1310,Mathematical sciences,STEM
+mathematical_sciences,2024,International,160,Mathematical sciences,STEM
+mathematical_sciences,2024,UK,1355,Mathematical sciences,STEM
+mathematical_sciences,2025,International,160,Mathematical sciences,STEM
+mathematical_sciences,2025,UK,1300,Mathematical sciences,STEM
+medicine,2019,International,105,Medicine,Health
+medicine,2019,UK,820,Medicine,Health
+medicine,2020,International,125,Medicine,Health
+medicine,2020,UK,1400,Medicine,Health
+medicine,2021,International,95,Medicine,Health
+medicine,2021,UK,650,Medicine,Health
+medicine,2022,International,185,Medicine,Health
+medicine,2022,UK,955,Medicine,Health
+medicine,2023,International,105,Medicine,Health
+medicine,2023,UK,1135,Medicine,Health
+medicine,2024,International,155,Medicine,Health
+medicine,2024,UK,940,Medicine,Health
+medicine,2025,International,250,Medicine,Health
+medicine,2025,UK,710,Medicine,Health
+nursing_midwifery,2019,International,50,Nursing and midwifery,Health
+nursing_midwifery,2019,UK,3225,Nursing and midwifery,Health
+nursing_midwifery,2020,International,80,Nursing and midwifery,Health
+nursing_midwifery,2020,UK,4645,Nursing and midwifery,Health
+nursing_midwifery,2021,International,60,Nursing and midwifery,Health
+nursing_midwifery,2021,UK,3355,Nursing and midwifery,Health
+nursing_midwifery,2022,International,60,Nursing and midwifery,Health
+nursing_midwifery,2022,UK,3750,Nursing and midwifery,Health
+nursing_midwifery,2023,International,60,Nursing and midwifery,Health
+nursing_midwifery,2023,UK,4280,Nursing and midwifery,Health
+nursing_midwifery,2024,International,75,Nursing and midwifery,Health
+nursing_midwifery,2024,UK,4395,Nursing and midwifery,Health
+nursing_midwifery,2025,International,105,Nursing and midwifery,Health
+nursing_midwifery,2025,UK,4695,Nursing and midwifery,Health
+physical_sciences,2019,International,210,Physical sciences,STEM
+physical_sciences,2019,UK,1525,Physical sciences,STEM
+physical_sciences,2020,International,210,Physical sciences,STEM
+physical_sciences,2020,UK,1635,Physical sciences,STEM
+physical_sciences,2021,International,80,Physical sciences,STEM
+physical_sciences,2021,UK,890,Physical sciences,STEM
+physical_sciences,2022,International,100,Physical sciences,STEM
+physical_sciences,2022,UK,1080,Physical sciences,STEM
+physical_sciences,2023,International,115,Physical sciences,STEM
+physical_sciences,2023,UK,1315,Physical sciences,STEM
+physical_sciences,2024,International,135,Physical sciences,STEM
+physical_sciences,2024,UK,1445,Physical sciences,STEM
+physical_sciences,2025,International,105,Physical sciences,STEM
+physical_sciences,2025,UK,1265,Physical sciences,STEM
+psychology,2019,International,310,Psychology,Social sciences
+psychology,2019,UK,3290,Psychology,Social sciences
+psychology,2020,International,340,Psychology,Social sciences
+psychology,2020,UK,3760,Psychology,Social sciences
+psychology,2021,International,175,Psychology,Social sciences
+psychology,2021,UK,2550,Psychology,Social sciences
+psychology,2022,International,175,Psychology,Social sciences
+psychology,2022,UK,3110,Psychology,Social sciences
+psychology,2023,International,205,Psychology,Social sciences
+psychology,2023,UK,3500,Psychology,Social sciences
+psychology,2024,International,170,Psychology,Social sciences
+psychology,2024,UK,3350,Psychology,Social sciences
+psychology,2025,International,195,Psychology,Social sciences
+psychology,2025,UK,3375,Psychology,Social sciences
+social_sciences,2019,International,815,Social sciences,Social sciences
+social_sciences,2019,UK,9080,Social sciences,Social sciences
+social_sciences,2020,International,1015,Social sciences,Social sciences
+social_sciences,2020,UK,9620,Social sciences,Social sciences
+social_sciences,2021,International,460,Social sciences,Social sciences
+social_sciences,2021,UK,6510,Social sciences,Social sciences
+social_sciences,2022,International,565,Social sciences,Social sciences
+social_sciences,2022,UK,7520,Social sciences,Social sciences
+social_sciences,2023,International,600,Social sciences,Social sciences
+social_sciences,2023,UK,8065,Social sciences,Social sciences
+social_sciences,2024,International,655,Social sciences,Social sciences
+social_sciences,2024,UK,8095,Social sciences,Social sciences
+social_sciences,2025,International,655,Social sciences,Social sciences
+social_sciences,2025,UK,8640,Social sciences,Social sciences
