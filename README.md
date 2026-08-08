@@ -1,6 +1,6 @@
 # UK higher education: entry supply and demand by discipline
 
-**[Interactive dashboard →](https://GITHUB_USER.github.io/uk-he-supply-demand/)**
+**[Interactive dashboard →](https://khubaibahmed.github.io/uk-he-supply-demand/)**
 
 Applications, offers and entrants across the 2019–2025 UCAS cycles, cut by
 discipline and by UK against international domicile, followed through Clearing,
@@ -91,7 +91,7 @@ fetched so a given cycle can be checked across vintages.
 ## Reproducing it
 
 ```bash
-git clone https://github.com/GITHUB_USER/uk-he-supply-demand.git
+git clone https://github.com/khubaibahmed/uk-he-supply-demand.git
 cd uk-he-supply-demand
 python -m venv .venv && .venv/Scripts/activate   # source .venv/bin/activate on macOS/Linux
 pip install -r requirements.txt
