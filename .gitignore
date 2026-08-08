@@ -1,0 +1,16 @@
+# Raw source archives and extracts are large (~1 GB) and are reproducible
+# from scripts/fetch_data.py. Only the processed outputs are versioned.
+data/raw/
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
